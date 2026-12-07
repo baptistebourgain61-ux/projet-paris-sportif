@@ -113,6 +113,24 @@ def find_values(events, sport_key):
     return found
 
 
+def near_misses(events):
+    """Meilleurs écarts, même sous le seuil : pour vérifier que tout fonctionne."""
+    out = []
+    for ev in events:
+        by_book = {b["key"]: b for b in ev.get("bookmakers", [])}
+        sharp = by_book.get(CONFIG["sharp_bookmaker"])
+        if not sharp:
+            continue
+        fair = fair_odds(sharp["markets"][0]["outcomes"])
+        for bkey in CONFIG["bookmakers"]:
+            for m in by_book.get(bkey, {}).get("markets", [])[:1]:
+                for o in m["outcomes"]:
+                    k = o["name"] + str(o.get("point", ""))
+                    if k in fair:
+                        out.append((round(o["price"] / fair[k] - 1, 4), ev["home_team"], ev["away_team"], o["name"], bkey, o["price"], round(fair[k], 2)))
+    return out
+
+
 def tier(v):
     if v >= 0.08:
         return "🟢 ÉNORME VALUE"
@@ -157,7 +175,7 @@ def main():
     chosen = pick_sports(active, state)
     print("Compétitions scannées :", chosen, "| crédits restants :", remaining)
 
-    values = []
+    values, near = [], []
     for key in chosen:
         if remaining is not None and remaining < CONFIG["keep_credits"]:
             print("Plus assez de crédits ce mois-ci, on s'arrête.")
@@ -169,10 +187,17 @@ def main():
             oddsFormat="decimal",
             bookmakers=",".join([CONFIG["sharp_bookmaker"], *CONFIG["bookmakers"]]),
         )
+        seen = sorted({b["key"] for e in events for b in e.get("bookmakers", [])})
+        print(f"  {key}: {len(events)} matchs, bookmakers vus : {seen}")
         values += find_values(events, key)
+        near += near_misses(events)
         time.sleep(1)
 
     values.sort(key=lambda v: v["value"], reverse=True)
+    near.sort(reverse=True)
+    print("Meilleurs écarts (même sous le seuil) :")
+    for n in near[:8]:
+        print("  ", n)
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     sent_today = state["sent_per_day"].get(today, 0)
     for v in values:
