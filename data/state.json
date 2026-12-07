@@ -1,1 +1,7 @@
-{"rotation":0,"sent":{},"sent_per_day":{}}
+{
+ "rotation": 4,
+ "sent": {},
+ "sent_per_day": {
+  "2026-12-07": 0
+ }
+}
