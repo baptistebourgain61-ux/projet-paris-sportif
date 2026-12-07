@@ -1,0 +1,18 @@
+{
+  "bankroll": 500,
+  "kelly_fraction": 0.25,
+  "max_stake_pct": 3,
+  "min_value_pct": 2,
+  "alert_value_pct": 3,
+  "min_odds": 1.4,
+  "max_odds": 5.0,
+  "max_alerts_per_day": 8,
+  "regions": "eu,fr",
+  "markets": "h2h",
+  "sharp_bookmaker": "pinnacle",
+  "bookmakers": {"winamax_fr": "Winamax", "betclic_fr": "Betclic"},
+  "sports_fixed": ["soccer_france_ligue_one", "soccer_epl", "soccer_spain_la_liga", "soccer_italy_serie_a", "soccer_germany_bundesliga", "soccer_uefa_champs_league", "basketball_euroleague", "basketball_nba"],
+  "sports_prefix": ["tennis_atp_", "tennis_wta_"],
+  "sports_per_run": 4,
+  "keep_credits": 10
+}
