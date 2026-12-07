@@ -4,183 +4,198 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Projet Paris sportif</title>
-<meta name="claude:search" content="Tableau de bord de value betting : cartes de paris colorées selon la force de la value (énorme, bonne, correcte, pas de value), comparaison cote proposée et cote juste, cotes qui chutent, mise conseillée. Suivi des paris gagnés et perdus, statistiques de bankroll, calculateurs de cotes boostées et de freebets, limites de pertes. Ressemble à un ticket de pari et à un tableau de score.">
+<meta name="claude:search" content="Site façon bookmaker pour le value betting : liste des matchs par compétition avec boutons de cotes 1 N 2 et plus/moins, les cotes qui ont de la value ressortent en vert ou jaune. On clique une cote, elle va dans un coupon où l'on choisit la mise, puis on suit ses paris (en cours, gagné, perdu), son solde et ses statistiques. Inclut calculateurs de boosts et de freebets et limites de pertes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: un outil d'argent, lisible d'un coup d'œil, dense mais calme
-   IDEA un ticket de pari posé sur la pelouse ; la couleur du ticket dit tout de suite si c'est bon
-   PICTURE la grille de tickets : vert vif = énorme value, jaune = bonne, gris = correcte, rouge pâle = à éviter
-   COLOUR pelouse #0b5d3b, vert value #00b25a, jaune #ffc400, rouge #e5482d, ink #0f1a14 ; en sombre même code couleur
-   TYPE Barlow Condensed 700 (lettrage de maillot) + Barlow
-   LAYOUT bande verte titre + onglets, bandeau résumé + légende, tickets en grille auto ; une colonne sur téléphone */
-:root{color-scheme:light dark;--bg:light-dark(#eef2ee,#0a110d);--card:light-dark(#fff,#141f19);--ink:light-dark(#0f1a14,#eef5f0);--mute:light-dark(#56665d,#9fb3a7);--line:light-dark(#d8e1db,#26362d);--pitch:#0b5d3b;--pitch2:#0e7148;--t1:#00b25a;--t1s:light-dark(#e3f8ec,#0f2f1f);--t2:#ffc400;--t2s:light-dark(#fff6d6,#2e2710);--t3:light-dark(#8a9a90,#6f8378);--t3s:light-dark(#f1f4f2,#18231d);--no:#e5482d;--nos:light-dark(#fdeae6,#2d1612);--win:light-dark(#0a8a4a,#4fd08c);--lose:light-dark(#c4361b,#ff7a5c);--gold:#ffc400}
+/* VOICE work: un vrai site de paris, rapide à lire, les bonnes cotes sautent aux yeux
+   IDEA la page d'un bookmaker : sports à gauche, matchs et boutons de cotes au centre, coupon à droite
+   PICTURE la grille de boutons de cotes ; vert = énorme value, jaune = bonne, contour vert = correcte, gris = normale
+   COLOUR pelouse #0b5d3b pour la barre, vert value #00b25a, jaune #ffc400, rouge #e5482d, fond clair ou nuit
+   TYPE Barlow Condensed 700 pour les cotes et titres + Barlow
+   LAYOUT 3 colonnes sur ordinateur ; sur téléphone sports en puces, coupon en barre fixe en bas qui s'ouvre */
+:root{color-scheme:light dark;--bg:light-dark(#eef1ef,#0a110d);--card:light-dark(#fff,#141f19);--card2:light-dark(#f5f7f6,#1a2620);--ink:light-dark(#0f1a14,#eef5f0);--mute:light-dark(#5a6a61,#9fb3a7);--line:light-dark(#dde4df,#26362d);--pitch:#0b5d3b;--pitch2:#0e7148;--t1:#00b25a;--t2:#ffc400;--t2s:light-dark(#fff6d6,#2e2710);--t1s:light-dark(#e3f8ec,#0f2f1f);--win:light-dark(#0a8a4a,#4fd08c);--lose:light-dark(#c4361b,#ff7a5c);--sel:light-dark(#0f1a14,#eef5f0);--selt:light-dark(#fff,#0a110d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.big{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05;margin:0}
-.top{background:repeating-linear-gradient(90deg,var(--pitch) 0 80px,var(--pitch2) 80px 160px);color:#fff;padding:22px max(4vw,16px) 0}
-.top h1{font-size:clamp(32px,5vw,46px)}
-.top p{margin:4px 0 14px;opacity:.9;font-size:15px}
-nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;color:#fff;text-decoration:none;padding:11px 16px;border-radius:10px 10px 0 0;font-weight:600;font-size:15px;opacity:.85;position:relative}
-nav a.on{background:var(--bg);color:var(--ink);opacity:1}
-nav a .dot[hidden]{display:none}
-nav a .dot{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;margin-left:6px;border-radius:10px;background:var(--gold);color:#111;font-size:12px;font-weight:700}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-main{padding:20px max(4vw,16px) 48px;max-width:1240px;margin:0 auto}
-.demo{font-size:13px;color:var(--mute);margin:0 0 14px}
-.sum{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between;margin-bottom:14px}
-.sum h2{font-size:clamp(28px,4vw,40px)}
-.sum h2 em{font-style:normal;color:var(--t1)}
-.legend{display:flex;flex-wrap:wrap;gap:8px}
-.chip{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;padding:6px 12px;border-radius:20px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:40px}
-.chip i{width:12px;height:12px;border-radius:50%;display:inline-block}
-.chip[aria-pressed=true]{border-color:var(--ink)}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-details.help{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:16px}
-details.help summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
-details.help ol{margin:0 0 14px;padding-left:20px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
-.tk{background:var(--card);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;border:2px solid var(--line);position:relative}
-.tk .hd{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 16px;font-size:14px;font-weight:600}
-.tk .bd{padding:14px 16px 16px;display:grid;gap:12px;flex:1}
-.tk h3{font-size:26px}
-.tk .pk{font-size:17px;font-weight:600;margin-top:2px}
-.tk.t1{border-color:var(--t1);box-shadow:0 0 0 3px color-mix(in srgb,var(--t1) 25%,transparent)}
-.tk.t1 .hd{background:var(--t1);color:#fff}
-.tk.t2{border-color:var(--t2)}.tk.t2 .hd{background:var(--t2);color:#1a1400}
-.tk.t3 .hd{background:var(--t3s);color:var(--ink)}
-.tk.no{opacity:.72}.tk.no .hd{background:var(--nos);color:var(--lose)}
-.odds{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;text-align:center}
-.odds div{border-radius:12px;padding:8px 4px}
-.odds small{display:block;font-size:13px;color:var(--mute);font-weight:600}
-.odds .big{font-size:38px}
-.odds .bk{background:var(--t3s)}
-.t1 .odds .bk{background:var(--t1s)}.t1 .odds .bk .big{color:var(--t1)}
-.t2 .odds .bk{background:var(--t2s)}
-.no .odds .bk .big{color:var(--lose)}
-.odds .vs{font-size:22px;color:var(--mute);font-weight:700}
-.evrow{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.evrow .big{font-size:44px}
-.t1 .evrow .big{color:var(--t1)}.no .evrow .big{color:var(--lose)}
-.meter{height:12px;border-radius:6px;background:var(--line);position:relative;overflow:hidden}
-.meter b{position:absolute;inset:0 auto 0 0;border-radius:6px;background:var(--t3)}
-.t1 .meter b{background:var(--t1)}.t2 .meter b{background:var(--t2)}.no .meter b{background:var(--no)}
-.meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:13px;color:var(--mute)}
-.meta strong{display:block;font-size:18px;color:var(--ink);white-space:nowrap}
-.drop{display:flex;gap:10px;align-items:center;font-size:14px;background:var(--t2s);border-radius:10px;padding:6px 10px}
-.drop svg{flex:none}
-.new{background:#fff;color:#0b5d3b;border-radius:20px;padding:2px 9px;font-size:12px;font-weight:700}
-.t3 .new,.no .new{background:var(--ink);color:var(--bg)}
-.tk button{width:100%}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
-.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:start}
+body{background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big,.odd b{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05;margin:0}
+.top{background:var(--pitch);color:#fff;padding:14px max(3vw,16px) 0;position:sticky;top:0;z-index:20}
+.bar1{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.top h1{font-size:clamp(26px,4vw,34px)}
+.wallet{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.wallet span{background:rgba(255,255,255,.14);border-radius:10px;padding:6px 12px;font-size:14px;white-space:nowrap}
+.wallet b{font-size:18px;margin-left:4px}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-top:10px}
+nav a{flex:none;color:#fff;text-decoration:none;padding:10px 14px;font-weight:600;font-size:15px;opacity:.8;border-bottom:3px solid transparent}
+nav a.on{opacity:1;border-color:var(--t2)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--t2);outline-offset:2px}
+main{padding:16px max(3vw,16px) 120px;max-width:1400px;margin:0 auto}
+.demo{font-size:13px;color:var(--mute);margin:0 0 12px}
+.book{display:grid;grid-template-columns:190px minmax(0,1fr) 330px;gap:16px;align-items:start}
+.side{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;position:sticky;top:120px}
+.side h3{font-size:14px;color:var(--mute);font-family:Barlow;font-weight:600;padding:8px 10px 4px}
+.sp{display:flex;justify-content:space-between;width:100%;border:0;background:none;color:var(--ink);font:600 15px Barlow;padding:10px;border-radius:9px;cursor:pointer;min-height:42px;text-align:left}
+.sp.on{background:var(--pitch);color:#fff}
+.sp small{opacity:.7}
+.chips{display:none;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:12px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Barlow;padding:0 14px;min-height:40px;border-radius:20px;cursor:pointer}
+.chip.on{background:var(--pitch);color:#fff;border-color:var(--pitch)}
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:3px;margin-bottom:12px}
+.seg button{border:0;background:none;color:var(--ink);font:600 14px Barlow;padding:0 14px;min-height:36px;border-radius:7px;cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.only{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;margin-bottom:12px;cursor:pointer;color:var(--ink)}
+.only input{width:20px;height:20px;min-height:0;accent-color:var(--t1)}
+.hot{background:linear-gradient(90deg,var(--pitch),var(--pitch2));color:#fff;border-radius:14px;padding:14px;margin-bottom:16px}
+.hot h2{font-size:24px;margin-bottom:10px}
+.hot .row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
+.hc{flex:0 0 250px;scroll-snap-align:start;background:var(--card);color:var(--ink);border-radius:12px;padding:12px;border:0;text-align:left;cursor:pointer;font:inherit;display:grid;gap:6px}
+.hc .m{font-weight:700}
+.hc .l{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hc .l b{font:700 28px "Barlow Condensed";color:var(--t1)}
+.hc.t2 .l b{color:inherit}
+.hot p{margin:0;opacity:.9}
+.comp{margin-bottom:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.comp>h3{font-size:18px;padding:10px 14px;background:var(--card2);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px}
+.comp>h3 small{font:500 13px Barlow;color:var(--mute)}
+.mt{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,auto);gap:10px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
+.mt:last-child{border-bottom:0}
+.when{font-size:13px;color:var(--mute);line-height:1.25}
+.when b{display:block;color:var(--ink);font-size:15px}
+.teams{font-weight:600;line-height:1.3}
+.teams div{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.odds{display:grid;grid-auto-flow:column;grid-auto-columns:76px;gap:6px}
+.odd{position:relative;border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:9px;min-height:52px;padding:4px 2px;cursor:pointer;display:grid;place-items:center;font:inherit}
+.odd small{font-size:12px;color:var(--mute);font-weight:600;line-height:1}
+.odd b{font-size:22px}
+.odd i{position:absolute;top:-8px;right:-4px;font:700 11px Barlow;font-style:normal;padding:1px 5px;border-radius:8px;background:var(--ink);color:var(--bg);white-space:nowrap}
+.odd:hover{border-color:var(--ink)}
+.odd.t1{background:var(--t1);border-color:var(--t1);color:#fff}.odd.t1 small{color:#eafff2}
+.odd.t2{background:var(--t2);border-color:var(--t2);color:#1a1400}.odd.t2 small{color:#4a3c00}
+.odd.t3{border:2px solid var(--t1);background:var(--t1s)}
+.odd.on{background:var(--sel);border-color:var(--sel);color:var(--selt)}.odd.on small{color:var(--selt);opacity:.8}
+.empty{padding:28px;text-align:center;color:var(--mute)}
+.slip{background:var(--card);border:1px solid var(--line);border-radius:14px;position:sticky;top:120px;overflow:hidden}
+.slip .sh{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;background:var(--ink);color:var(--bg);border:0;width:100%;font:700 16px Barlow;cursor:default;text-align:left}
+.slip .sb{padding:14px;display:grid;gap:12px}
+.pick{font:700 20px "Barlow Condensed"}
+.bk2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bk2 button{border:2px solid var(--line);background:var(--card2);color:var(--ink);border-radius:10px;min-height:52px;font:600 14px Barlow;cursor:pointer}
+.bk2 button b{display:block;font:700 22px "Barlow Condensed"}
+.bk2 button.on{border-color:var(--ink)}
+.vline{display:flex;justify-content:space-between;gap:8px;font-size:14px;padding:8px 10px;border-radius:9px;background:var(--card2)}
+.vline.t1{background:var(--t1s)}.vline.t2{background:var(--t2s)}
+label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+input,select{font:16px Barlow,sans-serif;min-height:44px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.stk{display:flex;gap:6px;flex-wrap:wrap}
+.stk button{flex:1 1 auto;border:1px solid var(--line);background:var(--card2);color:var(--ink);border-radius:8px;min-height:38px;font:600 13px Barlow;cursor:pointer;white-space:nowrap}
+.gain{display:flex;justify-content:space-between;align-items:baseline}
+.gain .big{font-size:32px;color:var(--win)}
+button.go{background:var(--t1);color:#fff;border:0;border-radius:12px;min-height:52px;font:700 18px Barlow;cursor:pointer;width:100%}
+button.go:disabled{background:var(--line);color:var(--mute);cursor:not-allowed}
+.note{font-size:13px;color:var(--mute);margin:0}
+.warn{background:light-dark(#fdeae6,#2d1612);color:var(--lose);border-radius:9px;padding:8px 10px;font-size:14px;font-weight:600;margin:0}
+.x{border:0;background:none;color:var(--mute);font:600 14px Barlow;cursor:pointer;min-height:36px;text-decoration:underline}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{font-size:22px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px;align-items:start}
+.tabs2{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.bt{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.bt .bh{display:flex;justify-content:space-between;gap:8px;padding:8px 14px;font-size:13px;color:var(--mute);background:var(--card2)}
+.bt .bb{padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center}
+.bt .bb .pick{font-size:19px}
+.bt .num{text-align:right;white-space:nowrap}
+.bt .num b{font:700 22px "Barlow Condensed";display:block}
+.bt .act{display:flex;gap:8px;flex-wrap:wrap;padding:0 14px 12px}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px;white-space:nowrap;background:var(--t2);color:#1a1400}
+.pill.g{background:var(--win);color:#fff}.pill.p{background:var(--lose);color:#fff}.pill.a{background:var(--line);color:var(--ink)}
+.btn{font:600 15px Barlow;min-height:42px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--ink);cursor:pointer}
+.btn.g{background:var(--win);color:#fff;border-color:var(--win)}.btn.p{background:var(--lose);color:#fff;border-color:var(--lose)}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:10px;margin:14px 0}
 .kpi{border-top:3px solid var(--ink);padding-top:6px}
 .kpi .big{font-size:clamp(26px,3.4vw,34px);white-space:nowrap}
 .kpi small{display:block;color:var(--mute);font-size:13px}
 .pos{color:var(--win)}.neg{color:var(--lose)}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th{font-size:13px;color:var(--mute);font-weight:500;text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
-td{padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
-td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:20px;background:var(--t3s);white-space:nowrap}
-.tag.t1{background:var(--t1);color:#fff}.tag.t2{background:var(--t2);color:#1a1400}.tag.g{background:var(--win);color:#fff}.tag.p{background:var(--lose);color:#fff}
-.scroll{overflow-x:auto}
-button{font:600 15px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-button.pri{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.t1 button.pri{background:var(--t1);border-color:var(--t1);color:#fff}
-button.sm{min-height:36px;padding:0 10px;font-size:14px}
-button.g{background:var(--win);color:#fff;border-color:var(--win)}button.p{background:var(--lose);color:#fff;border-color:var(--lose)}
-button:hover{filter:brightness(1.07)}
-label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
-input,select{font:16px Barlow,sans-serif;min-height:44px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
-.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;align-items:end}
-.res{font-size:clamp(34px,5vw,52px)}
-.tg{background:#e8f1fb;color:#10202f;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:15px;max-width:380px;white-space:pre-line}
-:root[data-theme=dark] .tg{background:#1d2b38;color:#e3eef8}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tg{background:#1d2b38;color:#e3eef8}}
-.tl{list-style:none;margin:0;padding:0}
-.tl li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
-.tl .dt{width:14px;height:14px;border-radius:50%;background:var(--t3)}
-.tl .dt.t1{background:var(--t1)}.tl .dt.t2{background:var(--t2)}.tl .dt.g{background:var(--win)}.tl .dt.p{background:var(--lose)}
-.tl b{display:block}
-.tl small{color:var(--mute)}
 .fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
 #sv text{font:13px Barlow,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--card);stroke-width:4px}
-.bar{display:grid;grid-template-columns:6em minmax(0,1fr) 3.6em;align-items:center;gap:8px;font-size:14px;margin-bottom:8px}
-.bar i{display:block;height:14px;border-radius:7px;background:var(--line)}
-.bar i b{display:block;height:100%;border-radius:7px}
-.bar span:last-child{text-align:right;font-weight:600;white-space:nowrap}
+.hb{display:grid;grid-template-columns:6em minmax(0,1fr) 3.6em;align-items:center;gap:8px;font-size:14px;margin-bottom:8px}
+.hb i{display:block;height:14px;border-radius:7px;background:var(--line)}
+.hb i b{display:block;height:100%;border-radius:7px}
+.hb span:last-child{text-align:right;font-weight:600;white-space:nowrap}
 .lim i{display:block;height:12px;border-radius:6px;background:var(--line);margin-top:6px}
 .lim i b{display:block;height:100%;border-radius:6px;background:var(--win)}
-.lim.warn i b{background:var(--lose)}
+.lim.warnl i b{background:var(--lose)}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:12px;align-items:end}
+.res{font-size:clamp(34px,5vw,52px)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.dt{width:14px;height:14px;border-radius:50%;background:var(--mute)}.dt.t1{background:var(--t1)}.dt.t2{background:var(--t2)}
+.tl b{display:block}.tl small{color:var(--mute)}
+.tg{background:#e8f1fb;color:#10202f;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:15px;white-space:pre-line}
 section[hidden]{display:none}
-.card h3{font-size:24px;margin-bottom:10px}
-.note{font-size:14px;color:var(--mute)}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.empty{padding:30px;text-align:center;color:var(--mute);grid-column:1/-1}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;display:none;z-index:9}
-@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute)}.odds .big{font-size:32px}}
-@media(prefers-reduced-motion:no-preference){.tk.fresh .new{animation:pulse 1.6s ease-in-out infinite}@keyframes pulse{50%{transform:scale(1.12)}}}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:600;display:none;z-index:40;max-width:90vw}
+@media(max-width:1100px){.book{grid-template-columns:minmax(0,1fr) 320px}.side{display:none}.chips{display:flex}}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}
+.book{grid-template-columns:minmax(0,1fr)}
+.slip{position:fixed;left:0;right:0;bottom:0;top:auto;border-radius:16px 16px 0 0;z-index:30;box-shadow:0 -6px 24px rgba(0,0,0,.25);max-height:85svh;overflow:auto}
+.slip .sh{cursor:pointer;min-height:56px}
+.slip:not(.open) .sb{display:none}}
+@media(max-width:560px){.mt{grid-template-columns:minmax(0,1fr);gap:8px}.mt .when{display:flex;gap:8px}.mt .when b{display:inline;font-size:13px}.odds{grid-auto-columns:minmax(0,1fr)}.teams div{white-space:normal}}
+@media(prefers-reduced-motion:no-preference){.odd{transition:transform .12s}.odd:active{transform:scale(.95)}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="top">
-<h1>Projet Paris sportif</h1>
-<p>Les cotes Winamax et Betclic comparées à la cote juste. Vert = fonce, jaune = bon coup, gris = petit plus, rouge = à éviter.</p>
-<nav id="nav">
-<a href="#live">Live<span class="dot" id="n-live"></span></a><a href="#alertes">Alertes<span class="dot" id="n-al"></span></a><a href="#paris">Mes paris</a><a href="#stats">Stats</a><a href="#outils">Boosts et freebets</a><a href="#reglages">Réglages</a>
-</nav>
+<div class="bar1"><h1>Projet Paris sportif</h1>
+<div class="wallet"><span>Solde<b id="w-bal"></b></span><span>En jeu<b id="w-pend"></b></span></div></div>
+<nav id="nav"><a href="#live">Paris</a><a href="#paris">Mes paris</a><a href="#stats">Stats</a><a href="#alertes">Alertes</a><a href="#outils">Boosts et freebets</a><a href="#reglages">Réglages</a></nav>
 </header>
 <main>
-<p class="demo" id="demo">Version de démo : matchs, cotes et paris sont des exemples. Les vraies cotes s'affichent quand le site est en ligne sur GitHub.</p>
+<p class="demo" id="demo">Version de démo : matchs et cotes d'exemple. Les vraies cotes s'affichent sur le site en ligne.</p>
 
 <section id="v-live">
-<div class="sum"><h2 id="sumh"></h2><div class="legend" id="leg"></div></div>
-<div class="filters" id="spf"></div>
-<details class="help"><summary>Comment lire un ticket</summary><ol>
-<li><b>La couleur</b> dit la force de la value : vert = énorme (8 % et plus), jaune = bonne (5 à 8 %), gris = correcte (3 à 5 %), rouge = pas de value, ne pas jouer.</li>
-<li><b>À gauche</b>, la cote que te propose Winamax ou Betclic. <b>À droite</b>, la cote qu'il devrait y avoir d'après Pinnacle, le bookmaker le plus précis. Plus la cote de gauche dépasse celle de droite, mieux c'est.</li>
-<li><b>La value en %</b>, c'est ce que tu gagnes en moyenne sur le long terme pour 100 € misés. +10 % = +10 € en moyenne, pas à chaque fois.</li>
-<li><b>Cote qui chute</b> : les parieurs pros misent dessus chez Pinnacle, Winamax ou Betclic n'ont pas encore suivi. Il faut aller vite.</li>
-<li><b>Mise conseillée</b> : calculée selon la value et ta bankroll. Clique « J'ai parié » pour l'ajouter à tes paris.</li>
-</ol></details>
-<div class="cards" id="cards"></div>
-</section>
-
-<section id="v-alertes" hidden>
-<div class="grid">
-<div class="card"><h3>Aperçu Telegram</h3><div class="tg" id="tgp"></div><p class="note">Le bot n'envoie que les tickets verts et jaunes, 8 par jour au maximum, les meilleurs d'abord.</p></div>
-<div class="card"><h3>Dernières alertes</h3><ul class="tl" id="at"></ul></div>
+<div class="book">
+<aside class="side"><h3>Sports</h3><div id="sideS"></div></aside>
+<div>
+<div class="chips" id="chipS"></div>
+<div id="hot"></div>
+<div class="tools"><div class="seg" id="mk"><button data-m="h2h" class="on">Résultat</button><button data-m="totals">Plus / moins</button></div>
+<label class="only"><input type="checkbox" id="onlyV"> Que les cotes avec value</label></div>
+<div id="list"></div>
+</div>
+<aside class="slip" id="slip"></aside>
 </div>
 </section>
 
 <section id="v-paris" hidden>
-<div class="card" style="margin-bottom:20px"><h3>Ajouter un pari à la main</h3>
-<form class="form" id="bf">
+<div class="tabs2" id="ptab"></div>
+<div id="plist"></div>
+<details class="card" style="margin-top:16px"><summary style="cursor:pointer;font-weight:600;min-height:40px;display:flex;align-items:center">Ajouter un pari à la main</summary>
+<form class="form" id="bf" style="margin-top:12px">
 <label>Match<input id="f-m" required placeholder="PSG – Lens"></label>
 <label>Pari<input id="f-p" required placeholder="PSG gagne"></label>
 <label>Sport<select id="f-sp"><option>Foot</option><option>Tennis</option><option>Basket</option><option>Autre</option></select></label>
 <label>Bookmaker<select id="f-b"><option>Winamax</option><option>Betclic</option></select></label>
 <label>Cote<input id="f-o" type="number" step="0.01" min="1.01" required></label>
 <label>Mise (€)<input id="f-s" type="number" step="0.5" min="0.5" required></label>
-<label>Cote de clôture<input id="f-c" type="number" step="0.01" min="1.01" placeholder="facultatif"></label>
-<button class="pri" type="submit">Enregistrer</button>
-</form></div>
-<div class="card"><h3>Mes paris</h3><div class="scroll"><table class="stack" id="pt"></table></div></div>
+<button class="btn g" type="submit">Enregistrer</button>
+</form></details>
 </section>
 
 <section id="v-stats" hidden>
-<h2 style="font-size:clamp(30px,4vw,42px)" id="sh"></h2>
+<h2 style="font-size:clamp(28px,4vw,40px)" id="sh"></h2>
 <div class="kpis" id="kp"></div>
 <div class="grid">
-<div class="card"><h3>Ma bankroll</h3><div class="fig"><svg id="sv"></svg></div></div>
+<div class="card"><h3>Mon solde</h3><div class="fig"><svg id="sv"></svg></div></div>
 <div class="card"><h3>Par sport</h3><div id="bs"></div><h3 style="margin-top:20px">Mes limites</h3><div id="lm"></div></div>
+</div>
+</section>
+
+<section id="v-alertes" hidden>
+<div class="grid">
+<div class="card"><h3>Exemple de message Telegram</h3><div class="tg" id="tgp"></div><p class="note" style="margin-top:10px">Le bot n'envoie que les values à partir de +3 %, 8 par jour au maximum, juste après chaque scan (vers 9h17 et 16h17).</p></div>
+<div class="card"><h3>Values repérées</h3><ul class="tl" id="at"></ul></div>
 </div>
 </section>
 
@@ -192,22 +207,22 @@ section[hidden]{display:none}
 <div class="card"><h3>Convertir un freebet en argent réel</h3>
 <div class="form"><label>Freebet (€)<input id="fb-v" type="number" value="10"></label><label>Cote freebet (issue A)<input id="fb-a" type="number" step="0.01" value="4.50"></label><label>Cote de couverture (issue B, autre site)<input id="fb-b" type="number" step="0.01" value="1.30"></label></div>
 <p class="big res" id="fb-r"></p><p class="note" id="fb-t"></p>
-<p class="note">Principe : freebet sur la grosse cote chez un bookmaker, vrai argent sur l'issue inverse chez l'autre. Pour un match à deux issues (tennis, basket avec prolongations).</p></div>
+<p class="note">Freebet sur la grosse cote chez un bookmaker, vrai argent sur l'issue inverse chez l'autre. Pour un match à deux issues (tennis, basket).</p></div>
 </div>
 </section>
 
 <section id="v-reglages" hidden>
 <div class="card"><h3>Réglages</h3>
 <div class="form">
-<label>Bankroll (€)<input id="r-bk" type="number" step="10"></label>
+<label>Bankroll de départ (€)<input id="r-bk" type="number" step="10"></label>
 <label>Fraction de Kelly<select id="r-k"><option value="0.125">1/8 (prudent)</option><option value="0.25">1/4 (conseillé)</option><option value="0.5">1/2 (agressif)</option></select></label>
 <label>Mise max (% bankroll)<input id="r-cap" type="number" step="0.5"></label>
-<label>Seuil d'alerte (value %)<input id="r-th" type="number" step="0.5"></label>
+<label>Value minimum affichée (%)<input id="r-th" type="number" step="0.5"></label>
 <label>Perte max par semaine (€)<input id="r-lw" type="number" step="5"></label>
 <label>Perte max par mois (€)<input id="r-lm" type="number" step="5"></label>
 </div>
-<p class="note">Quand une limite est atteinte, les alertes s'arrêtent jusqu'à la période suivante. Réglages gardés dans ce navigateur pour la démo.</p>
-<button id="r-reset">Revenir aux valeurs conseillées</button>
+<p class="note" style="margin:12px 0">Quand une limite de pertes est atteinte, le coupon se bloque jusqu'à la semaine ou au mois suivant. Réglages et paris gardés dans ce navigateur.</p>
+<button class="btn" id="r-reset">Revenir aux valeurs conseillées</button>
 </div>
 </section>
 </main>
@@ -219,126 +234,132 @@ const DEF={bk:500,k:0.25,cap:3,th:3,lw:50,lm:120};
 const load=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let S=Object.assign({},DEF,load('pps-set',{}));
+const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eur=v=>(v<0?'−':'')+Math.abs(v).toFixed(2).replace('.',',')+' €';
 const pct=v=>(v>0?'+':v<0?'−':'')+Math.abs(v*100).toFixed(1).replace('.',',')+' %';
-const od=v=>v.toFixed(2).replace('.',',');
-const $=id=>document.getElementById(id);
-
-// ag = minutes depuis la détection ; h = historique de la cote juste (Pinnacle) si elle chute
-let VAL=[
-{sp:'Tennis',m:'Sinner – Draper',c:'ATP',t:'Lun. 20:30',p:'Draper gagne',b:'Winamax',o:3.40,f:2.95,ag:4,h:[3.35,3.30,3.20,3.10,2.95]},
-{sp:'Foot',m:'Lens – Marseille',c:'Ligue 1',t:'Mar. 21:00',p:'Plus de 2,5 buts',b:'Betclic',o:2.05,f:1.86,ag:11},
-{sp:'Basket',m:'Monaco – Real Madrid',c:'Euroligue',t:'Mar. 20:00',p:'Monaco −2,5',b:'Winamax',o:1.98,f:1.86,ag:38,h:[2.02,1.98,1.93,1.86]},
-{sp:'Foot',m:'Atalanta – Inter',c:'Serie A',t:'Mer. 20:45',p:'Les deux marquent',b:'Winamax',o:1.80,f:1.71,ag:52},
-{sp:'Foot',m:'Brest – Rennes',c:'Ligue 1',t:'Mer. 19:00',p:'Match nul',b:'Betclic',o:3.60,f:3.45,ag:95},
-{sp:'Tennis',m:'Gauff – Paolini',c:'WTA',t:'Jeu. 14:00',p:'Gauff gagne',b:'Betclic',o:1.62,f:1.57,ag:130},
-{sp:'Foot',m:'PSG – Lyon',c:'Ligue 1',t:'Dim. 20:45',p:'PSG gagne',b:'Winamax',o:1.55,f:1.58,ag:20},
-{sp:'Basket',m:'ASVEL – Olympiacos',c:'Euroligue',t:'Jeu. 20:30',p:'ASVEL gagne',b:'Betclic',o:2.70,f:2.85,ag:64}
-].map(v=>({...v,ev:v.o/v.f-1}));
-
-const tier=ev=>ev>=0.08?'t1':ev>=0.05?'t2':ev*100>=S.th?'t3':'no';
-const TL={t1:'Énorme value',t2:'Bonne value',t3:'Value correcte',no:'Pas de value'};
-const TC={t1:'var(--t1)',t2:'var(--t2)',t3:'var(--t3)',no:'var(--no)'};
+const od=v=>(+v).toFixed(2).replace('.',',');
+const grp=k=>k.startsWith('soccer')?'Foot':k.startsWith('tennis')?'Tennis':k.startsWith('basketball')?'Basket':'Autre';
+const tier=ev=>ev>=0.08?'t1':ev>=0.05?'t2':ev*100>=S.th?'t3':'';
+const TL={t1:'Énorme value',t2:'Bonne value',t3:'Value correcte','':'Pas de value'};
 const kelly=(o,f)=>{const p=1/f,fr=(p*o-1)/(o-1);return Math.max(0,Math.min(S.bk*fr*S.k,S.bk*S.cap/100))};
-const stake=v=>Math.round(kelly(v.o,v.f)*2)/2;
+const sugg=(o,f)=>Math.round(kelly(o,f)*2)/2;
 const ago=m=>m<60?`il y a ${m} min`:m<1440?`il y a ${Math.floor(m/60)} h`:`il y a ${Math.floor(m/1440)} j`;
-let fT='all',fS='Tous';
+const day=iso=>{const d=new Date(iso),t=new Date(),tm=new Date(t.getFullYear(),t.getMonth(),t.getDate()+1);return d.toDateString()===t.toDateString()?"Aujourd'hui":d.toDateString()===tm.toDateString()?'Demain':d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'numeric'})};
+const hm=iso=>new Date(iso).toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+const todayS=()=>{const n=new Date();return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`};
+let tt;const toast=m=>{const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(tt);tt=setTimeout(()=>t.style.display='none',2800)};
 
-let BETS=load('pps-bets',null)||[
-{d:'2026-11-08',sp:'Foot',m:'Lille – Nice',p:'Lille gagne',b:'Winamax',o:2.10,s:8,c:1.95,r:'g'},
-{d:'2026-11-10',sp:'Tennis',m:'Fritz – Ruud',p:'Ruud gagne',b:'Betclic',o:2.60,s:6,c:2.45,r:'p'},
-{d:'2026-11-14',sp:'Basket',m:'ASVEL – Fenerbahçe',p:'Plus de 158,5 pts',b:'Winamax',o:1.95,s:9,c:1.88,r:'g'},
-{d:'2026-11-17',sp:'Foot',m:'Lyon – Toulouse',p:'Toulouse +1',b:'Betclic',o:1.90,s:9,c:1.84,r:'p'},
-{d:'2026-11-20',sp:'Foot',m:'Bayern – Dortmund',p:'Les deux marquent',b:'Winamax',o:1.72,s:10,c:1.66,r:'g'},
-{d:'2026-11-23',sp:'Tennis',m:'Alcaraz – Zverev',p:'Zverev +4,5 jeux',b:'Winamax',o:2.00,s:8,c:1.90,r:'g'},
-{d:'2026-11-26',sp:'Foot',m:'Nantes – Monaco',p:'Nul',b:'Betclic',o:3.75,s:4,c:3.55,r:'p'},
-{d:'2026-11-29',sp:'Basket',m:'Paris – Partizan',p:'Paris gagne',b:'Winamax',o:2.30,s:7,c:2.15,r:'g'},
-{d:'2026-12-02',sp:'Foot',m:'Roma – Milan',p:'Moins de 2,5 buts',b:'Betclic',o:1.95,s:9,c:1.92,r:'p'},
-{d:'2026-12-05',sp:'Tennis',m:'Medvedev – Rune',p:'Rune gagne',b:'Winamax',o:2.25,s:7,c:2.05,r:'g'},
-{d:'2026-12-06',sp:'Foot',m:'Lens – Lille',p:'Lens gagne',b:'Betclic',o:2.40,s:7,c:2.30,r:'e'}
-];
+// Démo : mêmes champs que data/values.json écrit par le robot
+const H=h=>new Date(Date.now()+h*3600e3).toISOString();
+const DM=(id,sk,sp,home,away,h,h2,tot)=>({event:id,sport_key:sk,sport:sp,home,away,start:H(h),markets:{h2h:h2.map(([pick,fair,w,b],i)=>({id:id+'|h2h|'+i,pick,fair,books:{Winamax:w,Betclic:b}})),...(tot?{totals:tot.map(([pick,fair,w,b],i)=>({id:id+'|tot|'+i,pick,fair,books:{Winamax:w,Betclic:b}}))}:{})}});
+let DATA={updated:new Date().toISOString(),credits_left:null,values:[],matches:[
+DM('d1','soccer_france_ligue_one','Ligue 1','Lens','Marseille',5,[['Lens',2.40,2.62,2.45],['Nul',3.55,3.30,3.25],['Marseille',3.30,3.00,3.05]],[['Plus de 2,5',1.97,2.05,2.00],['Moins de 2,5',2.03,1.75,1.72]]),
+DM('d2','soccer_france_ligue_one','Ligue 1','Rennes','Monaco',28,[['Rennes',2.80,2.60,2.65],['Nul',3.60,3.40,3.45],['Monaco',2.55,2.45,2.50]],[['Plus de 2,5',1.80,1.72,1.75],['Moins de 2,5',2.25,2.05,2.10]]),
+DM('d3','soccer_epl','Premier League','Arsenal','Chelsea',30,[['Arsenal',1.95,1.88,1.85],['Nul',3.90,3.70,3.60],['Chelsea',4.10,3.80,4.25]],[['Plus de 2,5',1.85,1.80,1.78],['Moins de 2,5',2.18,2.05,2.08]]),
+DM('d4','tennis_atp_finals','ATP Finals','Sinner','Draper',3,[['Sinner',1.38,1.30,1.32],['Draper',3.62,3.40,3.25]]),
+DM('d5','basketball_euroleague','Euroligue','Monaco','Real Madrid',26,[['Monaco',1.92,1.98,1.85],['Real Madrid',2.08,1.85,1.95]]),
+DM('d6','basketball_nba','NBA','Chicago Bulls','Brooklyn Nets',8,[['Chicago Bulls',1.71,1.62,1.65],['Brooklyn Nets',2.35,2.25,2.30]])
+]};
+let BETS=load('pps-bets',null)||[];
 const prof=b=>b.r==='g'?b.s*(b.o-1):b.r==='p'?-b.s:0;
-const today=()=>{const n=new Date();return `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`};
-let tt;const toast=m=>{const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(tt);tt=setTimeout(()=>t.style.display='none',2600)};
+let fS='Tous',mk='h2h',onlyV=false,sel=null,selBk=null,stake=null,slipOpen=false,pTab='e';
 
-const V=['live','alertes','paris','stats','outils','reglages'];
-function route(){const h=location.hash.slice(1);const cur=V.includes(h)?h:'live';V.forEach(v=>$('v-'+v).hidden=v!==cur);document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));if(cur==='stats')drawChart()}
+function outs(){const r=[];for(const m of DATA.matches){if(new Date(m.start)<Date.now())continue;for(const [k,os] of Object.entries(m.markets))for(const o of os){const [bk,price]=Object.entries(o.books).sort((a,b)=>b[1]-a[1])[0];r.push({m,mk:k,o,bk,price,ev:price/o.fair-1})}}return r}
+function find(id){for(const x of outs())if(x.o.id===id)return x;return null}
+
+function balance(){const pend=BETS.filter(b=>b.r==='e').reduce((a,b)=>a+b.s,0);return {bal:S.bk+BETS.reduce((a,b)=>a+prof(b),0)-pend,pend}}
+function losses(){const n=new Date(),d=(n.getDay()+6)%7,ws=new Date(n.getFullYear(),n.getMonth(),n.getDate()-d),ms=new Date(n.getFullYear(),n.getMonth(),1);const l=f=>-Math.min(0,BETS.filter(b=>b.r!=='e'&&new Date(b.d+'T12:00')>=f).reduce((a,b)=>a+prof(b),0));return {w:l(ws),m:l(ms)}}
+function wallet(){const {bal,pend}=balance();$('w-bal').textContent=eur(bal);$('w-pend').textContent=eur(pend)}
+
+const V=['live','paris','stats','alertes','outils','reglages'];
+function route(){const h=location.hash.slice(1);const cur=V.includes(h)?h:'live';V.forEach(v=>$('v-'+v).hidden=v!==cur);document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));$('slip').style.display=cur==='live'?'':'none';if(cur==='stats')drawChart()}
 addEventListener('hashchange',route);
 
-const spark=h=>{const W=64,H=26,mn=Math.min(...h),mx=Math.max(...h),r=mx-mn||1;return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline fill="none" stroke="var(--lose)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${h.map((v,i)=>`${(i*(W-4)/(h.length-1)+2).toFixed(1)},${((mx-v)/r*(H-6)+3).toFixed(1)}`).join(' ')}"/></svg>`};
+function sports(){const all=DATA.matches.filter(m=>new Date(m.start)>=Date.now());const c={Tous:all.length};all.forEach(m=>{const g=grp(m.sport_key);c[g]=(c[g]||0)+1});const L=['Tous','Foot','Tennis','Basket'].filter(s=>c[s]);
+$('sideS').innerHTML=L.map(s=>`<button class="sp${fS===s?' on':''}" data-s="${s}">${s}<small>${c[s]}</small></button>`).join('');
+$('chipS').innerHTML=L.map(s=>`<button class="chip${fS===s?' on':''}" data-s="${s}">${s} ${c[s]}</button>`).join('')}
 
-function live(){
-const all=VAL.map(v=>({...v,tr:tier(v.ev)})).sort((a,b)=>b.ev-a.ev);
-const val=all.filter(v=>v.tr!=='no'),big=val.filter(v=>v.tr==='t1').length,nw=val.filter(v=>v.ag<=15).length;
-$('sumh').innerHTML=val.length?`${val.length} value${val.length>1?'s':''} en ce moment${big?`, dont <em>${big} énorme${big>1?'s':''}</em>`:''}`:'Pas de value pour l\'instant : voici les matchs les plus proches';
-$('n-live').textContent=nw||'';$('n-live').hidden=!nw;
-const cnt=t=>all.filter(v=>v.tr===t).length;
-$('leg').innerHTML=[['all','Tout',null],['t1','Énorme',TC.t1],['t2','Bonne',TC.t2],['t3','Correcte',TC.t3],['no','À éviter',TC.no]].map(([k,l,c])=>`<button class="chip" data-t="${k}" aria-pressed="${fT===k}">${c?`<i style="background:${c}"></i>`:''}${l} <span class="note">${k==='all'?all.length:cnt(k)}</span></button>`).join('');
-$('spf').innerHTML=['Tous','Foot','Tennis','Basket'].map(s=>`<button class="chip" data-s="${s}" aria-pressed="${fS===s}">${s}</button>`).join('');
-const L=all.filter(v=>(fT==='all'||v.tr===fT)&&(fS==='Tous'||v.sp===fS));
-$('cards').innerHTML=L.length?L.map(v=>{const i=VAL.indexOf(VAL.find(x=>x.m===v.m&&x.p===v.p)),s=stake(v),w=Math.max(4,Math.min(100,v.ev/0.15*100));return `<article class="tk ${v.tr}${v.ag<=15&&v.tr!=='no'?' fresh':''}">
-<div class="hd"><span>${TL[v.tr]}</span><span class="row">${v.ag<=15&&v.tr!=='no'?'<span class="new">Nouveau</span>':''}<span>${esc(ago(v.ag))}</span></span></div>
-<div class="bd"><div><span class="note">${esc(v.sp)} · ${esc(v.c)} · ${esc(v.t)}</span><h3>${esc(v.m)}</h3><div class="pk">${esc(v.p)}</div></div>
-<div class="odds"><div class="bk"><small>${esc(v.b)}</small><span class="big">${od(v.o)}</span></div><span class="vs">${v.ev>=0?'&gt;':'&lt;'}</span><div><small>Cote juste</small><span class="big">${od(v.f)}</span></div></div>
-<div><div class="evrow"><span class="big">${pct(v.ev)}</span><span class="note">${v.tr==='no'?'la cote est trop basse':'de value'}</span></div><div class="meter"><b style="width:${v.ev>0?w:100}%"></b></div></div>
-${v.h?`<div class="drop">${spark(v.h)}<span><b>Cote qui chute</b> chez Pinnacle : ${od(v.h[0])} → ${od(v.h[v.h.length-1])}</span></div>`:''}
-${v.tr==='no'?'<p class="note" style="margin:0">Ne pas jouer : Winamax ou Betclic paient moins que la vraie chance.</p>':`<div class="meta"><span>Mise conseillée<strong>${eur(s)}</strong></span><span>Gain si gagné<strong>${eur(s*(v.o-1))}</strong></span><span>Vraie chance<strong>${Math.round(100/v.f)} %</strong></span></div>
-<button class="pri" data-bet="${i}">J'ai parié ${eur(s)}</button>`}
-</div></article>`}).join(''):'<p class="empty">Aucun ticket pour ce filtre.</p>';
-const h=val[0];if(h)$('tgp').textContent=`${h.tr==='t1'?'🟢 ÉNORME VALUE':'🟡 BONNE VALUE'} ${pct(h.ev)}\n${h.sp} · ${h.c} · ${h.t}\n${h.m}\n➜ ${h.p} @ ${od(h.o)} (${h.b})\nCote juste : ${od(h.f)}\nMise conseillée : ${eur(stake(h))}${h.h?'\n⚠️ Cote qui chute, fais vite':''}`;
-}
-$('leg').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){fT=b.dataset.t;live()}});
-$('spf').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){fS=b.dataset.s;live()}});
-$('cards').addEventListener('click',e=>{const b=e.target.closest('[data-bet]');if(!b)return;const v=VAL[+b.dataset.bet];BETS.push({d:today(),sp:v.sp,m:v.m,p:v.p,b:v.b,o:v.o,s:stake(v),c:null,r:'e'});save('pps-bets',BETS);all();toast(`Ajouté à Mes paris : ${v.p}, ${eur(stake(v))}`)});
+function hot(){const V2=outs().filter(x=>tier(x.ev)==='t1'||tier(x.ev)==='t2').sort((a,b)=>b.ev-a.ev);
+$('hot').innerHTML=`<div class="hot"><h2>${V2.length?`${V2.length} grosse${V2.length>1?'s':''} value${V2.length>1?'s':''} en ce moment`:'Pas de grosse value pour l\'instant'}</h2>${V2.length?`<div class="row">${V2.map(x=>`<button class="hc ${tier(x.ev)}" data-o="${esc(x.o.id)}"><span class="note">${esc(x.m.sport)} · ${day(x.m.start)} ${hm(x.m.start)}</span><span class="m">${esc(x.m.home)} – ${esc(x.m.away)}</span><span class="l"><span>${esc(x.o.pick)} · ${esc(x.bk)}</span><b>${od(x.price)}</b></span><span class="note"><span class="pill" style="${tier(x.ev)==='t1'?'background:var(--t1);color:#fff':''}">${pct(x.ev)}</span> cote juste ${od(x.o.fair)}</span></button>`).join('')}</div>`:'<p>Les cotes en vert ou en jaune apparaîtront ici. En attendant, les meilleures cotes sont marquées dans la liste.</p>'}</div>`}
 
-function alerts(){
-const A=[...VAL.filter(v=>tier(v.ev)==='t1'||tier(v.ev)==='t2').sort((a,b)=>a.ag-b.ag).map(v=>({k:tier(v.ev),a:v.m,b:`${v.p} @ ${od(v.o)} chez ${v.b}`,x:pct(v.ev),w:ago(v.ag)})),{k:'g',a:'Medvedev – Rune',b:'Rune gagne : gagné',x:'+8,75 €',w:'ven. 22:48'},{k:'p',a:'Roma – Milan',b:'Moins de 2,5 buts : perdu',x:'−9,00 €',w:'mar. 22:40'}];
-$('n-al').textContent=A.filter(a=>a.k==='t1').length||'';$('n-al').hidden=!$('n-al').textContent;
-$('at').innerHTML=A.map(a=>`<li><span class="dt ${a.k}"></span><span><b>${esc(a.a)}</b><small>${esc(a.b)} · ${esc(a.w)}</small></span><span class="tag ${a.k}">${esc(a.x)}</span></li>`).join('');
-}
+function list(){
+const ms=DATA.matches.filter(m=>new Date(m.start)>=Date.now()&&(fS==='Tous'||grp(m.sport_key)===fS)&&m.markets[mk]).filter(m=>!onlyV||m.markets[mk].some(o=>tier(Math.max(...Object.values(o.books))/o.fair-1)));
+const by={};ms.sort((a,b)=>a.start.localeCompare(b.start)).forEach(m=>(by[m.sport]=by[m.sport]||[]).push(m));
+$('list').innerHTML=Object.keys(by).length?Object.entries(by).map(([c,arr])=>`<div class="comp"><h3>${esc(c)}<small>${arr.length} match${arr.length>1?'s':''}</small></h3>${arr.map(m=>{const os=m.markets[mk],lab=mk==='h2h'?(os.length===3?['1','N','2']:['1','2']):os.map(o=>o.pick.replace('Plus de','+').replace('Moins de','−'));
+return `<div class="mt"><div class="when"><b>${hm(m.start)}</b>${day(m.start)}</div><div class="teams"><div>${esc(m.home)}</div><div>${esc(m.away)}</div></div><div class="odds">${os.map((o,i)=>{const p=Math.max(...Object.values(o.books)),ev=p/o.fair-1,t=tier(ev);return `<button class="odd ${t}${sel===o.id?' on':''}" data-o="${esc(o.id)}" title="${esc(o.pick)} : cote juste ${od(o.fair)}"><small>${esc(lab[i])}</small><b>${od(p)}</b>${t?`<i>${pct(ev)}</i>`:''}</button>`}).join('')}</div></div>`}).join('')}</div>`).join(''):`<p class="empty card">${onlyV?'Aucune cote avec value pour ce filtre. Décoche « Que les cotes avec value » pour voir tous les matchs.':'Aucun match pour ce filtre.'}</p>`}
 
-function bets(){
-document.getElementById('pt').innerHTML='<thead><tr><th>Date</th><th>Match</th><th>Pari</th><th>Site</th><th class="n">Cote</th><th class="n">Mise</th><th class="n">CLV</th><th>Résultat</th><th class="n">Gain</th></tr></thead><tbody>'+
-BETS.slice().reverse().map((b,ri)=>{const i=BETS.length-1-ri,cl=b.c?b.o/b.c-1:null,g=prof(b);return `<tr><td>${esc(b.d.slice(8,10)+'/'+b.d.slice(5,7))}</td><td>${esc(b.m)}</td><td>${esc(b.p)}</td><td>${esc(b.b)}</td><td class="n">${od(b.o)}</td><td class="n">${eur(b.s)}</td><td class="n ${cl==null?'':cl>=0?'pos':'neg'}">${cl==null?'–':pct(cl)}</td><td>${b.r==='e'?`<span class="row"><button class="sm g" data-i="${i}" data-r="g">Gagné</button><button class="sm p" data-i="${i}" data-r="p">Perdu</button></span>`:`<span class="tag ${b.r}">${b.r==='g'?'Gagné':'Perdu'}</span>`}</td><td class="n ${g>0?'pos':g<0?'neg':''}"><b>${b.r==='e'?'en cours':eur(g)}</b></td></tr>`}).join('')+'</tbody>';
-}
-$('pt').addEventListener('click',e=>{const t=e.target.closest('button[data-i]');if(!t)return;BETS[+t.dataset.i].r=t.dataset.r;save('pps-bets',BETS);all()});
-$('bf').addEventListener('submit',e=>{e.preventDefault();const g=id=>$(id).value;BETS.push({d:today(),sp:g('f-sp'),m:g('f-m'),p:g('f-p'),b:g('f-b'),o:+g('f-o'),s:+g('f-s'),c:g('f-c')?+g('f-c'):null,r:'e'});save('pps-bets',BETS);e.target.reset();all();toast('Pari enregistré')});
+function slip(){const x=sel&&find(sel);const el=$('slip');el.classList.toggle('open',slipOpen);
+if(!x){el.innerHTML=`<button class="sh" id="sh-t"><span>Coupon</span><span>0</span></button><div class="sb"><p class="note">Clique sur une cote pour l'ajouter au coupon.</p><p class="note">Vert = énorme value, jaune = bonne value, contour vert = value correcte, gris = pas de value.</p></div>`;return}
+const bk=selBk&&x.o.books[selBk]?selBk:x.bk,o=x.o.books[bk],ev=o/x.o.fair-1,t=tier(ev),sg=sugg(o,x.o.fair),s=stake??sg,{w,m}=losses(),blocked=w>=S.lw||m>=S.lm,{bal}=balance();
+el.innerHTML=`<button class="sh" id="sh-t"><span>Coupon · ${esc(x.o.pick)} @ ${od(o)}</span><span>${slipOpen?'Fermer':'Gain '+eur(s*o)}</span></button><div class="sb">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span class="note">${esc(x.m.sport)} · ${day(x.m.start)} ${hm(x.m.start)}</span><button class="x" id="clr">Retirer</button></div>
+<div><div style="font-weight:600">${esc(x.m.home)} – ${esc(x.m.away)}</div><div class="pick">${esc(x.o.pick)}</div></div>
+<div class="bk2">${Object.entries(x.o.books).map(([b,p])=>`<button data-bk="${esc(b)}" class="${b===bk?'on':''}">${esc(b)}<b>${od(p)}</b></button>`).join('')}</div>
+<div class="vline ${t}"><span>Cote juste ${od(x.o.fair)} · ${TL[t]}</span><b class="${ev>=0?'pos':'neg'}">${pct(ev)}</b></div>
+<label>Ma mise (€)<input id="stk" type="number" min="0.5" step="0.5" inputmode="decimal" value="${s}"></label>
+<div class="stk">${sg>0?`<button data-v="${sg}">Conseillée ${eur(sg)}</button>`:''}${[5,10,20].map(v=>`<button data-v="${v}">${v} €</button>`).join('')}</div>
+<div class="gain"><span>Gain potentiel</span><span class="big" id="gn">${eur(s*o)}</span></div>
+${ev<0?'<p class="warn">Pas de value : cette cote paie moins que la vraie chance. Le site te conseille de ne pas la jouer.</p>':''}
+${blocked?`<p class="warn">Limite de pertes atteinte (${w>=S.lw?'semaine':'mois'}). Le coupon est bloqué jusqu'à la prochaine période.</p>`:''}
+<button class="go" id="go" ${blocked?'disabled':''}>Placer le pari</button>
+<p class="note">Ça n'envoie rien à ${esc(bk)} : place le pari sur l'appli ${esc(bk)}, puis valide ici pour le suivre. Solde après pari : ${eur(bal-s)}.</p></div>`}
 
-function stats(){
-const done=BETS.filter(b=>b.r!=='e'),mis=done.reduce((a,b)=>a+b.s,0),pr=done.reduce((a,b)=>a+prof(b),0),w=done.filter(b=>b.r==='g').length;
-const cl=BETS.filter(b=>b.c),clv=cl.length?cl.reduce((a,b)=>a+b.o/b.c-1,0)/cl.length:0;
-$('sh').innerHTML=pr>=0?`Tu es en bénéfice de <span class="pos">${eur(pr)}</span> sur ${done.length} paris`:`Tu es à <span class="neg">${eur(pr)}</span> sur ${done.length} paris`;
-$('kp').innerHTML=[[eur(mis),'total misé'],[eur(mis+pr),'total récupéré'],[`<span class="${pr>=0?'pos':'neg'}">${eur(pr)}</span>`,'bénéfice'],[`<span class="${pr>=0?'pos':'neg'}">${pct(mis?pr/mis:0)}</span>`,'ROI'],[`${w}/${done.length}`,'paris gagnés'],[`<span class="${clv>=0?'pos':'neg'}">${pct(clv)}</span>`,'CLV : tu bats la clôture ?']].map(k=>`<div class="kpi"><span class="big">${k[0]}</span><small>${k[1]}</small></div>`).join('');
+function pickOdd(id){if(sel===id){sel=null}else{sel=id;selBk=null;stake=null;slipOpen=true}live()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(b&&b.closest('#v-live')){pickOdd(b.dataset.o);return}
+const s=e.target.closest('[data-s]');if(s){fS=s.dataset.s;live()}});
+$('mk').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;mk=b.dataset.m;[...$('mk').children].forEach(c=>c.classList.toggle('on',c===b));list()});
+$('onlyV').addEventListener('change',e=>{onlyV=e.target.checked;list()});
+$('slip').addEventListener('click',e=>{if(e.target.closest('#sh-t')){slipOpen=!slipOpen;slip();return}
+if(e.target.closest('#clr')){sel=null;live();return}
+const bk=e.target.closest('[data-bk]');if(bk){selBk=bk.dataset.bk;stake=null;slip();return}
+const v=e.target.closest('[data-v]');if(v){stake=+v.dataset.v;slip();return}
+if(e.target.closest('#go')){const x=find(sel);if(!x)return;const bkk=selBk&&x.o.books[selBk]?selBk:x.bk,o=x.o.books[bkk],s=+$('stk').value;if(!(s>0)){toast('Indique une mise');return}
+BETS.push({d:todayS(),sp:grp(x.m.sport_key),m:`${x.m.home} – ${x.m.away}`,p:x.o.pick,b:bkk,o,s,f:x.o.fair,st:x.m.start,r:'e'});save('pps-bets',BETS);sel=null;slipOpen=false;all();toast(`Pari placé : ${x.o.pick} @ ${od(o)}, ${eur(s)}. Tu le retrouves dans Mes paris.`)}});
+$('slip').addEventListener('input',e=>{if(e.target.id!=='stk')return;stake=+e.target.value||0;const x=find(sel);if(!x)return;const bk=selBk&&x.o.books[selBk]?selBk:x.bk;$('gn').textContent=eur(stake*x.o.books[bk])});
+
+function live(){sports();hot();list();slip()}
+
+function paris(){const ne=BETS.filter(b=>b.r==='e').length;
+$('ptab').innerHTML=[['e','En cours',ne],['done','Terminés',BETS.length-ne],['all','Tous',BETS.length]].map(([k,l,n])=>`<button class="chip${pTab===k?' on':''}" data-pt="${k}">${l} ${n}</button>`).join('');
+const L=BETS.map((b,i)=>({b,i})).filter(({b})=>pTab==='all'||(pTab==='e'?b.r==='e':b.r!=='e')).reverse();
+$('plist').innerHTML=L.length?L.map(({b,i})=>{const g=prof(b),lab={e:'En cours',g:'Gagné',p:'Perdu',a:'Remboursé'}[b.r];return `<div class="bt"><div class="bh"><span>${esc(b.sp)} · ${esc(b.b)} · ${esc(b.d.slice(8,10)+'/'+b.d.slice(5,7))}</span><span class="pill ${b.r}">${lab}</span></div>
+<div class="bb"><div><div class="note">${esc(b.m)}</div><div class="pick">${esc(b.p)} @ ${od(b.o)}</div>${b.f?`<div class="note">Cote juste ${od(b.f)} · value ${pct(b.o/b.f-1)}</div>`:''}</div>
+<div class="num"><span class="note">Mise ${eur(b.s)}</span><b class="${g>0?'pos':g<0?'neg':''}">${b.r==='e'?'Gain '+eur(b.s*b.o):b.r==='g'?'+'+eur(g):b.r==='a'?'0,00 €':eur(g)}</b></div></div>
+<div class="act">${b.r==='e'?`<button class="btn g" data-i="${i}" data-r="g">Gagné</button><button class="btn p" data-i="${i}" data-r="p">Perdu</button><button class="btn" data-i="${i}" data-r="a">Remboursé</button>`:`<button class="btn" data-i="${i}" data-r="e">Remettre en cours</button>`}<button class="btn" data-del="${i}">Supprimer</button></div></div>`}).join(''):`<p class="empty card">${pTab==='e'?'Aucun pari en cours. Va dans Paris et clique sur une cote.':'Rien ici pour le moment.'}</p>`}
+$('ptab').addEventListener('click',e=>{const b=e.target.closest('[data-pt]');if(b){pTab=b.dataset.pt;paris()}});
+$('plist').addEventListener('click',e=>{const r=e.target.closest('[data-r]');if(r){BETS[+r.dataset.i].r=r.dataset.r;save('pps-bets',BETS);all();return}
+const d=e.target.closest('[data-del]');if(d){const i=+d.dataset.del;if(d.dataset.ok){BETS.splice(i,1);save('pps-bets',BETS);all()}else{d.dataset.ok=1;d.textContent='Confirmer la suppression'}}});
+$('bf').addEventListener('submit',e=>{e.preventDefault();const g=id=>$(id).value;BETS.push({d:todayS(),sp:g('f-sp'),m:g('f-m'),p:g('f-p'),b:g('f-b'),o:+g('f-o'),s:+g('f-s'),r:'e'});save('pps-bets',BETS);e.target.reset();all();toast('Pari enregistré')});
+
+function stats(){const done=BETS.filter(b=>b.r==='g'||b.r==='p'),mis=done.reduce((a,b)=>a+b.s,0),pr=done.reduce((a,b)=>a+prof(b),0),w=done.filter(b=>b.r==='g').length;
+const vb=BETS.filter(b=>b.f),av=vb.length?vb.reduce((a,b)=>a+b.o/b.f-1,0)/vb.length:0;
+$('sh').innerHTML=done.length?(pr>=0?`Tu es en bénéfice de <span class="pos">${eur(pr)}</span> sur ${done.length} paris`:`Tu es à <span class="neg">${eur(pr)}</span> sur ${done.length} paris`):'Tes stats apparaîtront après ton premier pari terminé';
+$('kp').innerHTML=[[eur(mis),'total misé'],[eur(mis+pr),'total récupéré'],[`<span class="${pr>=0?'pos':'neg'}">${eur(pr)}</span>`,'bénéfice'],[`<span class="${pr>=0?'pos':'neg'}">${pct(mis?pr/mis:0)}</span>`,'ROI'],[`${w}/${done.length}`,'paris gagnés'],[`<span class="${av>=0?'pos':'neg'}">${pct(av)}</span>`,'value moyenne prise']].map(k=>`<div class="kpi"><span class="big">${k[0]}</span><small>${k[1]}</small></div>`).join('');
 const sp={};done.forEach(b=>{sp[b.sp]=(sp[b.sp]||0)+prof(b)});const m=Math.max(1,...Object.values(sp).map(Math.abs));
-$('bs').innerHTML=Object.entries(sp).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="bar"><span>${esc(k)}</span><i><b style="width:${Math.abs(v)/m*100}%;background:${v>=0?'var(--win)':'var(--lose)'}"></b></i><span class="${v>=0?'pos':'neg'}">${v>=0?'+':'−'}${Math.abs(v).toFixed(0)} €</span></div>`).join('');
-const n=new Date(),day=(n.getDay()+6)%7,ws=new Date(n.getFullYear(),n.getMonth(),n.getDate()-day),ms=new Date(n.getFullYear(),n.getMonth(),1);
-const loss=from=>-Math.min(0,done.filter(b=>new Date(b.d+'T12:00')>=from).reduce((a,b)=>a+prof(b),0));
-$('lm').innerHTML=[['Cette semaine',loss(ws),S.lw],['Ce mois',loss(ms),S.lm]].map(([t,v,mx])=>`<div class="lim ${v>=mx*.8?'warn':''}" style="margin-bottom:12px"><div class="row" style="justify-content:space-between"><span>${t}</span><span>${eur(v)} perdus sur ${eur(mx)} autorisés</span></div><i><b style="width:${Math.min(100,v/mx*100)}%"></b></i></div>`).join('');
-}
+$('bs').innerHTML=Object.keys(sp).length?Object.entries(sp).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="hb"><span>${esc(k)}</span><i><b style="width:${Math.abs(v)/m*100}%;background:${v>=0?'var(--win)':'var(--lose)'}"></b></i><span class="${v>=0?'pos':'neg'}">${v>=0?'+':'−'}${Math.abs(v).toFixed(0)} €</span></div>`).join(''):'<p class="note">Pas encore de pari terminé.</p>';
+const l=losses();$('lm').innerHTML=[['Cette semaine',l.w,S.lw],['Ce mois',l.m,S.lm]].map(([t,v,mx])=>`<div class="lim ${v>=mx*.8?'warnl':''}" style="margin-bottom:12px"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><span>${t}</span><span>${eur(v)} perdus sur ${eur(mx)} autorisés</span></div><i><b style="width:${Math.min(100,v/mx*100)}%"></b></i></div>`).join('')}
 
 const sv=$('sv');
-function drawChart(){
-const W=sv.clientWidth,H=sv.clientHeight;if(!W)return;
-let b=S.bk;const pts=[{d:'Départ',v:b}];BETS.filter(x=>x.r!=='e').forEach(x=>{b+=prof(x);pts.push({d:x.d.slice(8,10)+'/'+x.d.slice(5,7),v:b})});
+function drawChart(){const W=sv.clientWidth,H=sv.clientHeight;if(!W)return;
+let b=S.bk;const pts=[{d:'Départ',v:b}];BETS.filter(x=>x.r==='g'||x.r==='p').forEach(x=>{b+=prof(x);pts.push({d:x.d.slice(8,10)+'/'+x.d.slice(5,7),v:b})});
 const ml=52,mr=16,mt=24,mb=28,lo=Math.min(...pts.map(p=>p.v)),hi=Math.max(...pts.map(p=>p.v)),pad=Math.max(5,(hi-lo)*.2),y0=lo-pad,y1=hi+pad;
-const X=i=>ml+i*(W-ml-mr)/Math.max(1,pts.length-1),Y=v=>mt+(y1-v)/(y1-y0)*(H-mt-mb);
+const X=i=>pts.length>1?ml+i*(W-ml-mr)/(pts.length-1):(ml+W-mr)/2,Y=v=>mt+(y1-v)/(y1-y0)*(H-mt-mb);
 const line=pts.map((p,i)=>`${i?'L':'M'}${X(i).toFixed(1)},${Y(p.v).toFixed(1)}`).join('');
-const ticks=[...new Set([y0+pad,(y0+y1)/2,y1-pad].map(v=>Math.round(v)))];
-const step=W<520?3:1,last=pts[pts.length-1],up=last.v>=S.bk;
+const ticks=[...new Set([y0+pad,(y0+y1)/2,y1-pad].map(v=>Math.round(v)))],step=W<520?3:1,last=pts[pts.length-1],up=last.v>=S.bk;
 sv.innerHTML=ticks.map(t=>`<line x1="${ml}" x2="${W-mr}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--line)"/><text x="${ml-6}" y="${Y(t)+4}" text-anchor="end">${t} €</text>`).join('')+
-`<line x1="${ml}" x2="${W-mr}" y1="${Y(S.bk)}" y2="${Y(S.bk)}" stroke="var(--mute)" stroke-dasharray="4 4"/>`+
-`<path d="${line}L${X(pts.length-1)},${H-mb}L${ml},${H-mb}Z" fill="${up?'var(--t1)':'var(--no)'}" opacity=".16"/><path d="${line}" fill="none" stroke="${up?'var(--win)':'var(--lose)'}" stroke-width="3"/>`+
+`<line x1="${ml}" x2="${W-mr}" y1="${Y(S.bk)}" y2="${Y(S.bk)}" stroke="var(--mute)" stroke-dasharray="4 4"/>`+(pts.length>1?`<path d="${line}L${X(pts.length-1)},${H-mb}L${ml},${H-mb}Z" fill="${up?'var(--t1)':'var(--lose)'}" opacity=".16"/><path d="${line}" fill="none" stroke="${up?'var(--win)':'var(--lose)'}" stroke-width="3"/>`:'')+
 pts.map((p,i)=>i%step?'':`<text x="${X(i)}" y="${H-8}" text-anchor="middle">${esc(p.d)}</text>`).join('')+
-`<circle cx="${X(pts.length-1)}" cy="${Y(last.v)}" r="5" fill="${up?'var(--win)':'var(--lose)'}"/><text x="${X(pts.length-1)-8}" y="${Y(last.v)-10}" text-anchor="end" style="fill:var(--ink);font-weight:600">${eur(last.v)}</text>`;
-}
+`<circle cx="${X(pts.length-1)}" cy="${Y(last.v)}" r="5" fill="${up?'var(--win)':'var(--lose)'}"/><text x="${X(pts.length-1)-8}" y="${Y(last.v)-10}" text-anchor="end" style="fill:var(--ink);font-weight:600">${eur(last.v)}</text>`}
 const ro=new ResizeObserver(drawChart);ro.observe(sv);
 
-function tools(){
-const g=id=>+$(id).value||0;
-const bo=g('b-o'),bf=g('b-f');if(bo>1&&bf>1){const ev=bo/bf-1,t=tier(ev);$('b-r').innerHTML=`<span style="color:${t==='no'?'var(--lose)':t==='t1'?'var(--win)':'inherit'}">${pct(ev)}</span> <span class="tag ${t}">${TL[t]}</span>`;$('b-t').textContent=ev>0?`À prendre. Mise conseillée ${eur(Math.round(kelly(bo,bf)*2)/2)}.`:'Pas de value : le boost paie moins que la vraie chance.'}
-const F=g('fb-v'),a=g('fb-a'),c=g('fb-b');if(F>0&&a>1&&c>1){const h=F*(a-1)/c,pr=F*(a-1)-h;$('fb-r').innerHTML=`<span class="pos">${eur(pr)}</span> garantis`;$('fb-t').textContent=`Mise ${eur(h)} en vrai argent sur l'issue B. Tu gardes ${(pr/F*100).toFixed(0)} % du freebet, quel que soit le résultat.`}
-}
+function alerts(){const now=Date.now(),A=(DATA.values||[]).filter(v=>new Date(v.start)>now&&v.value*100>=3);
+$('at').innerHTML=A.length?A.map(v=>`<li><span class="dt ${tier(v.value)}"></span><span><b>${esc(v.match)}</b><small>${esc(v.pick)} @ ${od(v.odds)} chez ${esc(v.bookmaker)} · repérée ${ago(Math.round((now-new Date(v.seen||DATA.updated))/60000))}</small></span><span class="pill" style="${tier(v.value)==='t1'?'background:var(--t1);color:#fff':''}">${pct(v.value)}</span></li>`).join(''):'<li><span class="dt"></span><span><b>Aucune value en cours</b><small>Le robot t\'enverra un message dès qu\'il en trouve une.</small></span><span></span></li>';
+$('tgp').textContent='🟢 ÉNORME VALUE +9,0 %\nLigue 1 · 13/12 20:45\nLens – Marseille\n➜ Lens @ 2,62 (Winamax)\nCote juste : 2,40\nMise conseillée : 10,00 €'}
+
+function tools(){const g=id=>+$(id).value||0;
+const bo=g('b-o'),bf=g('b-f');if(bo>1&&bf>1){const ev=bo/bf-1,t=tier(ev);$('b-r').innerHTML=`<span class="${ev>0?'pos':'neg'}">${pct(ev)}</span> <span class="pill" style="font-size:14px">${TL[t]}</span>`;$('b-t').textContent=ev>0?`À prendre. Mise conseillée ${eur(sugg(bo,bf))}.`:'Pas de value : le boost paie moins que la vraie chance.'}
+const F=g('fb-v'),a=g('fb-a'),c=g('fb-b');if(F>0&&a>1&&c>1){const h=F*(a-1)/c,pr=F*(a-1)-h;$('fb-r').innerHTML=`<span class="pos">${eur(pr)}</span> garantis`;$('fb-t').textContent=`Mise ${eur(h)} en vrai argent sur l'issue B. Tu gardes ${(pr/F*100).toFixed(0)} % du freebet, quel que soit le résultat.`}}
 ['b-o','b-f','fb-v','fb-a','fb-b'].forEach(id=>$(id).addEventListener('input',tools));
 
 const RM={bk:'r-bk',k:'r-k',cap:'r-cap',th:'r-th',lw:'r-lw',lm:'r-lm'};
@@ -346,22 +367,11 @@ function fillSet(){Object.entries(RM).forEach(([k,id])=>$(id).value=S[k])}
 Object.entries(RM).forEach(([k,id])=>$(id).addEventListener('change',e=>{const v=+e.target.value;if(v>0){S[k]=v;save('pps-set',S);all()}}));
 $('r-reset').addEventListener('click',()=>{S=Object.assign({},DEF);save('pps-set',S);fillSet();all()});
 
-function all(){live();alerts();bets();stats();tools();drawChart()}
+function all(){wallet();live();paris();stats();alerts();tools();drawChart()}
 fillSet();all();route();
 
-// Vraies données : écrites par le robot dans data/values.json (marche une fois le site en ligne)
-const MK={h2h:'Résultat',totals:'Plus/moins'};
-const grp=k=>k.startsWith('soccer')?'Foot':k.startsWith('tennis')?'Tennis':k.startsWith('basketball')?'Basket':'Autre';
-const when=iso=>{const d=new Date(iso);return d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'numeric'})+' '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})};
-fetch('data/values.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
-const now=Date.now(),ids=new Set(),rows=[];
-for(const r of [...(d.values||[]),...(d.board||[]).slice(0,30)]){if(ids.has(r.id)||new Date(r.start)<now)continue;ids.add(r.id);
-rows.push({sp:grp(String(r.sport_key)),c:`${r.sport} · ${MK[r.market]||r.market}`,m:r.match,t:when(r.start),p:r.pick,b:r.bookmaker,o:+r.odds,f:+r.fair,ev:+r.value,ag:Math.max(0,Math.round((now-new Date(r.seen||d.updated))/60000))})}
-VAL=rows;
-if(!load('pps-bets',null))BETS=[];
-const m=Math.round((now-new Date(d.updated))/60000);
-$('demo').textContent=`Vraies cotes : dernier scan ${ago(m)}, ${d.credits_left??'?'} crédits gratuits restants ce mois-ci. Les tickets rouges sont les meilleurs écarts trouvés quand il n'y a pas de value. Mes paris et Stats se remplissent avec tes vrais paris.`;
-all()}).catch(()=>{});
+fetch('data/values.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(!d.matches)return;DATA=d;
+$('demo').textContent=`Vraies cotes Winamax et Betclic · dernier scan ${ago(Math.round((Date.now()-new Date(d.updated))/60000))} · ${d.credits_left??'?'} crédits gratuits restants ce mois-ci`;all()}).catch(()=>{});
 }
 </script>
 </body>
