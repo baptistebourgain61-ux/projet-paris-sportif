@@ -8,7 +8,7 @@
   "max_odds": 5.0,
   "max_alerts_per_day": 8,
   "regions": "eu,fr",
-  "markets": "h2h",
+  "markets": "h2h,totals",
   "sharp_bookmaker": "pinnacle",
   "bookmakers": {"winamax_fr": "Winamax", "betclic_fr": "Betclic"},
   "sports_fixed": ["soccer_france_ligue_one", "soccer_epl", "soccer_spain_la_liga", "soccer_italy_serie_a", "soccer_germany_bundesliga", "soccer_uefa_champs_league", "basketball_euroleague", "basketball_nba"],

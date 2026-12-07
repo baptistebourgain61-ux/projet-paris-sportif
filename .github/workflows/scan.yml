@@ -2,7 +2,7 @@ name: Scan des values
 
 on:
   schedule:
-    # 2 passages par jour (heure UTC) : 4 compétitions x 2 crédits x 2 = 16 crédits/jour, soit moins de 500/mois
+    # 2 passages par jour (heure UTC) : 4 compétitions x 2 marchés x 2 = 16 crédits/jour, soit moins de 500/mois
     - cron: "17 8 * * *"
     - cron: "17 15 * * *"
   workflow_dispatch: {}
