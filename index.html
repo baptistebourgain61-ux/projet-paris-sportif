@@ -26,6 +26,7 @@ h1,h2,h3,.big{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;l
 nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 nav a{flex:none;color:#fff;text-decoration:none;padding:11px 16px;border-radius:10px 10px 0 0;font-weight:600;font-size:15px;opacity:.85;position:relative}
 nav a.on{background:var(--bg);color:var(--ink);opacity:1}
+nav a .dot[hidden]{display:none}
 nav a .dot{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;margin-left:6px;border-radius:10px;background:var(--gold);color:#111;font-size:12px;font-weight:700}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 main{padding:20px max(4vw,16px) 48px;max-width:1240px;margin:0 auto}
@@ -270,7 +271,7 @@ const spark=h=>{const W=64,H=26,mn=Math.min(...h),mx=Math.max(...h),r=mx-mn||1;r
 function live(){
 const all=VAL.map(v=>({...v,tr:tier(v.ev)})).sort((a,b)=>b.ev-a.ev);
 const val=all.filter(v=>v.tr!=='no'),big=val.filter(v=>v.tr==='t1').length,nw=val.filter(v=>v.ag<=15).length;
-$('sumh').innerHTML=`${val.length} values en ce moment${big?`, dont <em>${big} énorme${big>1?'s':''}</em>`:''}`;
+$('sumh').innerHTML=val.length?`${val.length} value${val.length>1?'s':''} en ce moment${big?`, dont <em>${big} énorme${big>1?'s':''}</em>`:''}`:'Pas de value pour l\'instant : voici les matchs les plus proches';
 $('n-live').textContent=nw||'';$('n-live').hidden=!nw;
 const cnt=t=>all.filter(v=>v.tr===t).length;
 $('leg').innerHTML=[['all','Tout',null],['t1','Énorme',TC.t1],['t2','Bonne',TC.t2],['t3','Correcte',TC.t3],['no','À éviter',TC.no]].map(([k,l,c])=>`<button class="chip" data-t="${k}" aria-pressed="${fT===k}">${c?`<i style="background:${c}"></i>`:''}${l} <span class="note">${k==='all'?all.length:cnt(k)}</span></button>`).join('');
