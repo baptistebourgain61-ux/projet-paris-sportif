@@ -137,7 +137,7 @@ section[hidden]{display:none}
 </nav>
 </header>
 <main>
-<p class="demo">Version de démo : matchs, cotes et paris sont des exemples. Les vraies cotes arriveront avec le branchement gratuit.</p>
+<p class="demo" id="demo">Version de démo : matchs, cotes et paris sont des exemples. Les vraies cotes s'affichent quand le site est en ligne sur GitHub.</p>
 
 <section id="v-live">
 <div class="sum"><h2 id="sumh"></h2><div class="legend" id="leg"></div></div>
@@ -225,7 +225,7 @@ const od=v=>v.toFixed(2).replace('.',',');
 const $=id=>document.getElementById(id);
 
 // ag = minutes depuis la détection ; h = historique de la cote juste (Pinnacle) si elle chute
-const VAL=[
+let VAL=[
 {sp:'Tennis',m:'Sinner – Draper',c:'ATP',t:'Lun. 20:30',p:'Draper gagne',b:'Winamax',o:3.40,f:2.95,ag:4,h:[3.35,3.30,3.20,3.10,2.95]},
 {sp:'Foot',m:'Lens – Marseille',c:'Ligue 1',t:'Mar. 21:00',p:'Plus de 2,5 buts',b:'Betclic',o:2.05,f:1.86,ag:11},
 {sp:'Basket',m:'Monaco – Real Madrid',c:'Euroligue',t:'Mar. 20:00',p:'Monaco −2,5',b:'Winamax',o:1.98,f:1.86,ag:38,h:[2.02,1.98,1.93,1.86]},
@@ -241,7 +241,7 @@ const TL={t1:'Énorme value',t2:'Bonne value',t3:'Value correcte',no:'Pas de val
 const TC={t1:'var(--t1)',t2:'var(--t2)',t3:'var(--t3)',no:'var(--no)'};
 const kelly=(o,f)=>{const p=1/f,fr=(p*o-1)/(o-1);return Math.max(0,Math.min(S.bk*fr*S.k,S.bk*S.cap/100))};
 const stake=v=>Math.round(kelly(v.o,v.f)*2)/2;
-const ago=m=>m<60?`il y a ${m} min`:`il y a ${Math.floor(m/60)} h`;
+const ago=m=>m<60?`il y a ${m} min`:m<1440?`il y a ${Math.floor(m/60)} h`:`il y a ${Math.floor(m/1440)} j`;
 let fT='all',fS='Tous';
 
 let BETS=load('pps-bets',null)||[
@@ -276,8 +276,8 @@ const cnt=t=>all.filter(v=>v.tr===t).length;
 $('leg').innerHTML=[['all','Tout',null],['t1','Énorme',TC.t1],['t2','Bonne',TC.t2],['t3','Correcte',TC.t3],['no','À éviter',TC.no]].map(([k,l,c])=>`<button class="chip" data-t="${k}" aria-pressed="${fT===k}">${c?`<i style="background:${c}"></i>`:''}${l} <span class="note">${k==='all'?all.length:cnt(k)}</span></button>`).join('');
 $('spf').innerHTML=['Tous','Foot','Tennis','Basket'].map(s=>`<button class="chip" data-s="${s}" aria-pressed="${fS===s}">${s}</button>`).join('');
 const L=all.filter(v=>(fT==='all'||v.tr===fT)&&(fS==='Tous'||v.sp===fS));
-$('cards').innerHTML=L.length?L.map(v=>{const i=VAL.indexOf(VAL.find(x=>x.m===v.m&&x.p===v.p)),s=stake(v),w=Math.max(4,Math.min(100,v.ev/0.15*100));return `<article class="tk ${v.tr}${v.ag<=15?' fresh':''}">
-<div class="hd"><span>${TL[v.tr]}</span><span class="row">${v.ag<=15?'<span class="new">Nouveau</span>':''}<span>${esc(ago(v.ag))}</span></span></div>
+$('cards').innerHTML=L.length?L.map(v=>{const i=VAL.indexOf(VAL.find(x=>x.m===v.m&&x.p===v.p)),s=stake(v),w=Math.max(4,Math.min(100,v.ev/0.15*100));return `<article class="tk ${v.tr}${v.ag<=15&&v.tr!=='no'?' fresh':''}">
+<div class="hd"><span>${TL[v.tr]}</span><span class="row">${v.ag<=15&&v.tr!=='no'?'<span class="new">Nouveau</span>':''}<span>${esc(ago(v.ag))}</span></span></div>
 <div class="bd"><div><span class="note">${esc(v.sp)} · ${esc(v.c)} · ${esc(v.t)}</span><h3>${esc(v.m)}</h3><div class="pk">${esc(v.p)}</div></div>
 <div class="odds"><div class="bk"><small>${esc(v.b)}</small><span class="big">${od(v.o)}</span></div><span class="vs">${v.ev>=0?'&gt;':'&lt;'}</span><div><small>Cote juste</small><span class="big">${od(v.f)}</span></div></div>
 <div><div class="evrow"><span class="big">${pct(v.ev)}</span><span class="note">${v.tr==='no'?'la cote est trop basse':'de value'}</span></div><div class="meter"><b style="width:${v.ev>0?w:100}%"></b></div></div>
@@ -347,6 +347,20 @@ $('r-reset').addEventListener('click',()=>{S=Object.assign({},DEF);save('pps-set
 
 function all(){live();alerts();bets();stats();tools();drawChart()}
 fillSet();all();route();
+
+// Vraies données : écrites par le robot dans data/values.json (marche une fois le site en ligne)
+const MK={h2h:'Résultat',totals:'Plus/moins'};
+const grp=k=>k.startsWith('soccer')?'Foot':k.startsWith('tennis')?'Tennis':k.startsWith('basketball')?'Basket':'Autre';
+const when=iso=>{const d=new Date(iso);return d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'numeric'})+' '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})};
+fetch('data/values.json',{cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+const now=Date.now(),ids=new Set(),rows=[];
+for(const r of [...(d.values||[]),...(d.board||[]).slice(0,30)]){if(ids.has(r.id)||new Date(r.start)<now)continue;ids.add(r.id);
+rows.push({sp:grp(String(r.sport_key)),c:`${r.sport} · ${MK[r.market]||r.market}`,m:r.match,t:when(r.start),p:r.pick,b:r.bookmaker,o:+r.odds,f:+r.fair,ev:+r.value,ag:Math.max(0,Math.round((now-new Date(r.seen||d.updated))/60000))})}
+VAL=rows;
+if(!load('pps-bets',null))BETS=[];
+const m=Math.round((now-new Date(d.updated))/60000);
+$('demo').textContent=`Vraies cotes : dernier scan ${ago(m)}, ${d.credits_left??'?'} crédits gratuits restants ce mois-ci. Les tickets rouges sont les meilleurs écarts trouvés quand il n'y a pas de value. Mes paris et Stats se remplissent avec tes vrais paris.`;
+all()}).catch(()=>{});
 }
 </script>
 </body>
