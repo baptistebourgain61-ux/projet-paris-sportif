@@ -1,161 +1,206 @@
 {
- "updated": "2026-12-21T16:03:20.301164+00:00",
- "credits_left": 252,
+ "updated": "2026-12-22T08:58:25.782129+00:00",
+ "credits_left": 244,
  "last_scan": [
-  "soccer_germany_bundesliga",
-  "soccer_italy_serie_a",
-  "soccer_spain_la_liga",
-  "soccer_uefa_champs_league"
+  "basketball_euroleague",
+  "basketball_nba",
+  "soccer_epl",
+  "soccer_france_ligue_one"
  ],
- "values": [
-  {
-   "id": "5cfb7d965de425be6f221c01d4fd4d36|betclic_fr|h2h|Brooklyn Nets",
-   "event": "5cfb7d965de425be6f221c01d4fd4d36",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "match": "Brooklyn Nets – Portland Trail Blazers",
-   "start": "2026-12-22T00:40:00Z",
-   "market": "h2h",
-   "pick": "Brooklyn Nets",
-   "bookmaker": "Betclic",
-   "odds": 3.12,
-   "fair": 3.049,
-   "value": 0.0234,
-   "stake": 1.5,
-   "seen": "2026-12-21T09:11:22.178053+00:00"
-  }
- ],
+ "values": [],
  "matches": [
   {
-   "event": "99bda48fd8bed04e7157ac15a1b50a9a",
-   "sport_key": "soccer_epl",
-   "sport": "EPL",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "start": "2026-12-21T20:00:00Z",
+   "event": "7d7ff9b58a987edf730a121291b703f5",
+   "sport_key": "basketball_euroleague",
+   "sport": "Basketball Euroleague",
+   "home": "Beşiktaş J.K.",
+   "away": "Fenerbahce SK",
+   "start": "2026-12-22T17:00:00Z",
    "markets": {
     "h2h": [
      {
-      "id": "99bda48fd8bed04e7157ac15a1b50a9a|h2h|Chelsea",
-      "pick": "Chelsea",
-      "fair": 2.084,
+      "id": "7d7ff9b58a987edf730a121291b703f5|h2h|Beşiktaş J.K.",
+      "pick": "Beşiktaş J.K.",
+      "fair": 3.186,
       "books": {
-       "Winamax": 1.9,
-       "Betclic": 1.97
+       "Winamax": 2.6
       }
      },
      {
-      "id": "99bda48fd8bed04e7157ac15a1b50a9a|h2h|Draw",
-      "pick": "Nul",
-      "fair": 3.93,
+      "id": "7d7ff9b58a987edf730a121291b703f5|h2h|Fenerbahce SK",
+      "pick": "Fenerbahce SK",
+      "fair": 1.458,
       "books": {
-       "Winamax": 3.7,
-       "Betclic": 3.8
-      }
-     },
-     {
-      "id": "99bda48fd8bed04e7157ac15a1b50a9a|h2h|Aston Villa",
-      "pick": "Aston Villa",
-      "fair": 3.765,
-      "books": {
-       "Winamax": 3.2,
-       "Betclic": 3.47
+       "Winamax": 1.31
       }
      }
     ]
    }
   },
   {
-   "event": "757d17128db67ba3b3eb351149229ff8",
-   "sport_key": "soccer_spain_la_liga",
-   "sport": "La Liga - Spain",
-   "home": "Athletic Bilbao",
-   "away": "Real Betis",
-   "start": "2026-12-21T20:00:00Z",
+   "event": "2fbae628a66caa775c7c0f9056723adc",
+   "sport_key": "basketball_euroleague",
+   "sport": "Basketball Euroleague",
+   "home": "Hapoel Tel Aviv",
+   "away": "KK Partizan NIS",
+   "start": "2026-12-22T18:45:00Z",
    "markets": {
     "h2h": [
      {
-      "id": "757d17128db67ba3b3eb351149229ff8|h2h|Athletic Bilbao",
-      "pick": "Athletic Bilbao",
-      "fair": 1.985,
+      "id": "2fbae628a66caa775c7c0f9056723adc|h2h|Hapoel Tel Aviv",
+      "pick": "Hapoel Tel Aviv",
+      "fair": 1.478,
+      "books": {
+       "Winamax": 1.36
+      }
+     },
+     {
+      "id": "2fbae628a66caa775c7c0f9056723adc|h2h|KK Partizan NIS",
+      "pick": "KK Partizan NIS",
+      "fair": 3.092,
+      "books": {
+       "Winamax": 2.45
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "862eccca9db3c338a499e5916b1d19ea",
+   "sport_key": "basketball_euroleague",
+   "sport": "Basketball Euroleague",
+   "home": "ASVEL Lyon Villeurbanne",
+   "away": "FC Barcelona Bàsquet",
+   "start": "2026-12-22T19:00:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "862eccca9db3c338a499e5916b1d19ea|h2h|ASVEL Lyon Villeurbanne",
+      "pick": "ASVEL Lyon Villeurbanne",
+      "fair": 2.699,
+      "books": {
+       "Winamax": 2.2
+      }
+     },
+     {
+      "id": "862eccca9db3c338a499e5916b1d19ea|h2h|FC Barcelona Bàsquet",
+      "pick": "FC Barcelona Bàsquet",
+      "fair": 1.588,
+      "books": {
+       "Winamax": 1.43
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "fefcc68daf077b1c22ba86778802d7a4",
+   "sport_key": "basketball_euroleague",
+   "sport": "Basketball Euroleague",
+   "home": "FC Bayern München",
+   "away": "Olympiacos",
+   "start": "2026-12-22T19:00:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "fefcc68daf077b1c22ba86778802d7a4|h2h|FC Bayern München",
+      "pick": "FC Bayern München",
+      "fair": 3.575,
+      "books": {
+       "Winamax": 2.9
+      }
+     },
+     {
+      "id": "fefcc68daf077b1c22ba86778802d7a4|h2h|Olympiacos",
+      "pick": "Olympiacos",
+      "fair": 1.388,
+      "books": {
+       "Winamax": 1.25
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "b2e91ecafe82090962e66a687c054999",
+   "sport_key": "basketball_euroleague",
+   "sport": "Basketball Euroleague",
+   "home": "Virtus Segafredo Bologna",
+   "away": "Real Madrid",
+   "start": "2026-12-22T19:30:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "b2e91ecafe82090962e66a687c054999|h2h|Virtus Segafredo Bologna",
+      "pick": "Virtus Segafredo Bologna",
+      "fair": 2.819,
+      "books": {
+       "Winamax": 2.35
+      }
+     },
+     {
+      "id": "b2e91ecafe82090962e66a687c054999|h2h|Real Madrid",
+      "pick": "Real Madrid",
+      "fair": 1.55,
+      "books": {
+       "Winamax": 1.39
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "d21907eacb8c50d2d52ce084bc76c9e6",
+   "sport_key": "basketball_nba",
+   "sport": "NBA",
+   "home": "Washington Wizards",
+   "away": "Toronto Raptors",
+   "start": "2026-12-23T00:10:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "d21907eacb8c50d2d52ce084bc76c9e6|h2h|Washington Wizards",
+      "pick": "Washington Wizards",
+      "fair": 1.95,
       "books": {
        "Winamax": 1.82,
-       "Betclic": 1.91
+       "Betclic": 1.82
       }
      },
      {
-      "id": "757d17128db67ba3b3eb351149229ff8|h2h|Draw",
-      "pick": "Nul",
-      "fair": 4.072,
+      "id": "d21907eacb8c50d2d52ce084bc76c9e6|h2h|Toronto Raptors",
+      "pick": "Toronto Raptors",
+      "fair": 2.053,
       "books": {
-       "Winamax": 3.75,
-       "Betclic": 3.8
-      }
-     },
-     {
-      "id": "757d17128db67ba3b3eb351149229ff8|h2h|Real Betis",
-      "pick": "Real Betis",
-      "fair": 3.99,
-      "books": {
-       "Winamax": 3.45,
-       "Betclic": 3.65
+       "Winamax": 1.9,
+       "Betclic": 1.96
       }
      }
     ]
    }
   },
   {
-   "event": "dd9fa39a6ba8816678764ec93ef67b8b",
+   "event": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
    "sport_key": "basketball_nba",
    "sport": "NBA",
-   "home": "Charlotte Hornets",
-   "away": "Philadelphia 76ers",
-   "start": "2026-12-22T00:10:00Z",
+   "home": "Oklahoma City Thunder",
+   "away": "Detroit Pistons",
+   "start": "2026-12-23T01:10:00Z",
    "markets": {
     "h2h": [
      {
-      "id": "dd9fa39a6ba8816678764ec93ef67b8b|h2h|Charlotte Hornets",
-      "pick": "Charlotte Hornets",
-      "fair": 2.246,
-      "books": {
-       "Winamax": 2.1,
-       "Betclic": 2.13
-      }
-     },
-     {
-      "id": "dd9fa39a6ba8816678764ec93ef67b8b|h2h|Philadelphia 76ers",
-      "pick": "Philadelphia 76ers",
-      "fair": 1.803,
-      "books": {
-       "Winamax": 1.7,
-       "Betclic": 1.7
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "f8ea204f50d5bb3fef7bea4eed6acd37",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Cleveland Cavaliers",
-   "away": "New York Knicks",
-   "start": "2026-12-22T00:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "f8ea204f50d5bb3fef7bea4eed6acd37|h2h|Cleveland Cavaliers",
-      "pick": "Cleveland Cavaliers",
-      "fair": 1.771,
+      "id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Oklahoma City Thunder",
+      "pick": "Oklahoma City Thunder",
+      "fair": 1.811,
       "books": {
        "Winamax": 1.7,
        "Betclic": 1.7
       }
      },
      {
-      "id": "f8ea204f50d5bb3fef7bea4eed6acd37|h2h|New York Knicks",
-      "pick": "New York Knicks",
-      "fair": 2.297,
+      "id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9|h2h|Detroit Pistons",
+      "pick": "Detroit Pistons",
+      "fair": 2.233,
       "books": {
        "Winamax": 2.05,
        "Betclic": 2.12
@@ -165,120 +210,30 @@
    }
   },
   {
-   "event": "cb8922b3ac0e004b0dbf29e5bf98509e",
+   "event": "579feb8412bfc62b1689f8f81b86796d",
    "sport_key": "basketball_nba",
    "sport": "NBA",
-   "home": "Orlando Magic",
-   "away": "Sacramento Kings",
-   "start": "2026-12-22T00:10:00Z",
+   "home": "Golden State Warriors",
+   "away": "Dallas Mavericks",
+   "start": "2026-12-23T03:40:00Z",
    "markets": {
     "h2h": [
      {
-      "id": "cb8922b3ac0e004b0dbf29e5bf98509e|h2h|Orlando Magic",
-      "pick": "Orlando Magic",
-      "fair": 1.253,
+      "id": "579feb8412bfc62b1689f8f81b86796d|h2h|Golden State Warriors",
+      "pick": "Golden State Warriors",
+      "fair": 1.689,
       "books": {
-       "Winamax": 1.18,
-       "Betclic": 1.17
+       "Winamax": 1.6,
+       "Betclic": 1.57
       }
      },
      {
-      "id": "cb8922b3ac0e004b0dbf29e5bf98509e|h2h|Sacramento Kings",
-      "pick": "Sacramento Kings",
-      "fair": 4.959,
+      "id": "579feb8412bfc62b1689f8f81b86796d|h2h|Dallas Mavericks",
+      "pick": "Dallas Mavericks",
+      "fair": 2.451,
       "books": {
-       "Winamax": 4.6,
-       "Betclic": 4.8
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "5cfb7d965de425be6f221c01d4fd4d36",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Brooklyn Nets",
-   "away": "Portland Trail Blazers",
-   "start": "2026-12-22T00:40:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "5cfb7d965de425be6f221c01d4fd4d36|h2h|Brooklyn Nets",
-      "pick": "Brooklyn Nets",
-      "fair": 3.049,
-      "books": {
-       "Winamax": 3.05,
-       "Betclic": 3.12
-      }
-     },
-     {
-      "id": "5cfb7d965de425be6f221c01d4fd4d36|h2h|Portland Trail Blazers",
-      "pick": "Portland Trail Blazers",
-      "fair": 1.488,
-      "books": {
-       "Winamax": 1.36,
-       "Betclic": 1.35
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "1e66036661055475504803371bc82ec3",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Miami Heat",
-   "away": "Chicago Bulls",
-   "start": "2026-12-22T00:40:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "1e66036661055475504803371bc82ec3|h2h|Miami Heat",
-      "pick": "Miami Heat",
-      "fair": 1.39,
-      "books": {
-       "Winamax": 1.31,
-       "Betclic": 1.3
-      }
-     },
-     {
-      "id": "1e66036661055475504803371bc82ec3|h2h|Chicago Bulls",
-      "pick": "Chicago Bulls",
-      "fair": 3.567,
-      "books": {
-       "Winamax": 3.3,
-       "Betclic": 3.4
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "f5a5219eab1cc44727004fe2bbc4ea22",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Minnesota Timberwolves",
-   "away": "Phoenix Suns",
-   "start": "2026-12-22T01:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "f5a5219eab1cc44727004fe2bbc4ea22|h2h|Minnesota Timberwolves",
-      "pick": "Minnesota Timberwolves",
-      "fair": 1.339,
-      "books": {
-       "Winamax": 1.27,
-       "Betclic": 1.27
-      }
-     },
-     {
-      "id": "f5a5219eab1cc44727004fe2bbc4ea22|h2h|Phoenix Suns",
-      "pick": "Phoenix Suns",
-      "fair": 3.946,
-      "books": {
-       "Winamax": 3.6,
-       "Betclic": 3.68
+       "Winamax": 2.2,
+       "Betclic": 2.17
       }
      }
     ]
@@ -296,28 +251,28 @@
      {
       "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h|Aston Villa",
       "pick": "Aston Villa",
-      "fair": 2.413,
+      "fair": 2.278,
       "books": {
-       "Winamax": 2.2,
-       "Betclic": 2.17
+       "Winamax": 2.15,
+       "Betclic": 2.1
       }
      },
      {
       "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.64,
+      "fair": 3.66,
       "books": {
        "Winamax": 3.4,
-       "Betclic": 3.33
+       "Betclic": 3.35
       }
      },
      {
       "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7|h2h|Leeds United",
       "pick": "Leeds United",
-      "fair": 3.217,
+      "fair": 3.474,
       "books": {
-       "Winamax": 2.9,
-       "Betclic": 2.97
+       "Winamax": 2.95,
+       "Betclic": 3.07
       }
      }
     ]
@@ -374,16 +329,16 @@
      {
       "id": "a9308d139486c3c9767c76add61aada4|h2h|Ipswich Town",
       "pick": "Ipswich Town",
-      "fair": 4.563,
+      "fair": 4.858,
       "books": {
-       "Winamax": 3.95,
-       "Betclic": 4.15
+       "Winamax": 4.0,
+       "Betclic": 4.3
       }
      },
      {
       "id": "a9308d139486c3c9767c76add61aada4|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.46,
+      "fair": 4.444,
       "books": {
        "Winamax": 4.0,
        "Betclic": 3.9
@@ -392,10 +347,10 @@
      {
       "id": "a9308d139486c3c9767c76add61aada4|h2h|Brentford",
       "pick": "Brentford",
-      "fair": 1.796,
+      "fair": 1.757,
       "books": {
-       "Winamax": 1.68,
-       "Betclic": 1.66
+       "Winamax": 1.66,
+       "Betclic": 1.64
       }
      }
     ]
@@ -413,28 +368,28 @@
      {
       "id": "e2a2fa09d2bd02cdc67c863c701b4d39|h2h|Fulham",
       "pick": "Fulham",
-      "fair": 4.263,
+      "fair": 4.285,
       "books": {
-       "Winamax": 3.55,
-       "Betclic": 3.68
+       "Winamax": 3.65,
+       "Betclic": 3.73
       }
      },
      {
       "id": "e2a2fa09d2bd02cdc67c863c701b4d39|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.912,
+      "fair": 3.893,
       "books": {
-       "Winamax": 3.6,
-       "Betclic": 3.5
+       "Winamax": 3.7,
+       "Betclic": 3.55
       }
      },
      {
       "id": "e2a2fa09d2bd02cdc67c863c701b4d39|h2h|Brighton and Hove Albion",
       "pick": "Brighton and Hove Albion",
-      "fair": 1.961,
+      "fair": 1.962,
       "books": {
-       "Winamax": 1.86,
-       "Betclic": 1.84
+       "Winamax": 1.82,
+       "Betclic": 1.82
       }
      }
     ]
@@ -452,27 +407,27 @@
      {
       "id": "7064340b123ba9c9621fc6e531258efa|h2h|Everton",
       "pick": "Everton",
-      "fair": 1.922,
+      "fair": 1.953,
       "books": {
-       "Winamax": 1.78,
-       "Betclic": 1.76
+       "Winamax": 1.82,
+       "Betclic": 1.78
       }
      },
      {
       "id": "7064340b123ba9c9621fc6e531258efa|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.669,
+      "fair": 3.607,
       "books": {
-       "Winamax": 3.55,
-       "Betclic": 3.37
+       "Winamax": 3.4,
+       "Betclic": 3.35
       }
      },
      {
       "id": "7064340b123ba9c9621fc6e531258efa|h2h|Sunderland",
       "pick": "Sunderland",
-      "fair": 4.826,
+      "fair": 4.744,
       "books": {
-       "Winamax": 4.2,
+       "Winamax": 4.1,
        "Betclic": 4.2
       }
      }
@@ -491,27 +446,27 @@
      {
       "id": "680ffa7384c1137e4ff2049506e55af2|h2h|Hull City",
       "pick": "Hull City",
-      "fair": 6.043,
+      "fair": 6.259,
       "books": {
-       "Winamax": 4.9,
+       "Winamax": 5.1,
        "Betclic": 5.25
       }
      },
      {
       "id": "680ffa7384c1137e4ff2049506e55af2|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.739,
+      "fair": 4.87,
       "books": {
        "Winamax": 4.4,
-       "Betclic": 4.25
+       "Betclic": 4.3
       }
      },
      {
       "id": "680ffa7384c1137e4ff2049506e55af2|h2h|Liverpool",
       "pick": "Liverpool",
-      "fair": 1.604,
+      "fair": 1.575,
       "books": {
-       "Winamax": 1.5,
+       "Winamax": 1.49,
        "Betclic": 1.48
       }
      }
@@ -530,28 +485,28 @@
      {
       "id": "ea74062cacb8d0c5b9267b578f2c63db|h2h|Newcastle United",
       "pick": "Newcastle United",
-      "fair": 4.04,
+      "fair": 4.048,
       "books": {
        "Winamax": 3.45,
-       "Betclic": 3.68
+       "Betclic": 3.63
       }
      },
      {
       "id": "ea74062cacb8d0c5b9267b578f2c63db|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.308,
+      "fair": 4.306,
       "books": {
        "Winamax": 3.95,
-       "Betclic": 3.85
+       "Betclic": 3.83
       }
      },
      {
       "id": "ea74062cacb8d0c5b9267b578f2c63db|h2h|Manchester City",
       "pick": "Manchester City",
-      "fair": 1.922,
+      "fair": 1.921,
       "books": {
        "Winamax": 1.76,
-       "Betclic": 1.76
+       "Betclic": 1.78
       }
      }
     ]
@@ -569,27 +524,27 @@
      {
       "id": "35e5fdddd98872b3c4efe4a58ce46563|h2h|Coventry City",
       "pick": "Coventry City",
-      "fair": 4.901,
+      "fair": 5.046,
       "books": {
-       "Winamax": 4.2,
-       "Betclic": 4.45
+       "Winamax": 4.3,
+       "Betclic": 4.5
       }
      },
      {
       "id": "35e5fdddd98872b3c4efe4a58ce46563|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.683,
+      "fair": 4.715,
       "books": {
-       "Winamax": 4.2,
+       "Winamax": 4.3,
        "Betclic": 4.1
       }
      },
      {
       "id": "35e5fdddd98872b3c4efe4a58ce46563|h2h|Chelsea",
       "pick": "Chelsea",
-      "fair": 1.717,
+      "fair": 1.696,
       "books": {
-       "Winamax": 1.6,
+       "Winamax": 1.58,
        "Betclic": 1.58
       }
      }
@@ -608,25 +563,25 @@
      {
       "id": "5b74cd66d034e40568553b0e702b69f1|h2h|Manchester United",
       "pick": "Manchester United",
-      "fair": 2.258,
+      "fair": 2.218,
       "books": {
-       "Winamax": 2.05,
+       "Winamax": 2.0,
        "Betclic": 2.03
       }
      },
      {
       "id": "5b74cd66d034e40568553b0e702b69f1|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.915,
+      "fair": 4.002,
       "books": {
-       "Winamax": 3.55,
-       "Betclic": 3.48
+       "Winamax": 3.6,
+       "Betclic": 3.5
       }
      },
      {
       "id": "5b74cd66d034e40568553b0e702b69f1|h2h|Nottingham Forest",
       "pick": "Nottingham Forest",
-      "fair": 3.314,
+      "fair": 3.342,
       "books": {
        "Winamax": 3.0,
        "Betclic": 3.1
@@ -647,27 +602,27 @@
      {
       "id": "66cb0f1b125af7ca4659af3183762b24|h2h|Crystal Palace",
       "pick": "Crystal Palace",
-      "fair": 6.885,
+      "fair": 7.268,
       "books": {
-       "Winamax": 5.6,
+       "Winamax": 5.9,
        "Betclic": 5.9
       }
      },
      {
       "id": "66cb0f1b125af7ca4659af3183762b24|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.958,
+      "fair": 5.07,
       "books": {
        "Winamax": 4.7,
-       "Betclic": 4.5
+       "Betclic": 4.55
       }
      },
      {
       "id": "66cb0f1b125af7ca4659af3183762b24|h2h|Arsenal",
       "pick": "Arsenal",
-      "fair": 1.531,
+      "fair": 1.503,
       "books": {
-       "Winamax": 1.44,
+       "Winamax": 1.42,
        "Betclic": 1.41
       }
      }
@@ -686,28 +641,28 @@
      {
       "id": "7b8e9fbe2e01f6d226912da50200056b|h2h|Tottenham Hotspur",
       "pick": "Tottenham Hotspur",
-      "fair": 2.648,
+      "fair": 2.687,
       "books": {
-       "Winamax": 2.3,
-       "Betclic": 2.32
+       "Winamax": 2.35,
+       "Betclic": 2.4
       }
      },
      {
       "id": "7b8e9fbe2e01f6d226912da50200056b|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.779,
+      "fair": 3.638,
       "books": {
-       "Winamax": 3.4,
-       "Betclic": 3.33
+       "Winamax": 3.35,
+       "Betclic": 3.4
       }
      },
      {
       "id": "7b8e9fbe2e01f6d226912da50200056b|h2h|Brighton and Hove Albion",
       "pick": "Brighton and Hove Albion",
-      "fair": 2.795,
+      "fair": 2.833,
       "books": {
-       "Winamax": 2.45,
-       "Betclic": 2.5
+       "Winamax": 2.4,
+       "Betclic": 2.57
       }
      }
     ]
@@ -725,28 +680,28 @@
      {
       "id": "11f8dde7b5944d106be79aee8c88f4db|h2h|Hull City",
       "pick": "Hull City",
-      "fair": 5.289,
+      "fair": 5.25,
       "books": {
-       "Winamax": 4.3,
-       "Betclic": 4.45
+       "Winamax": 4.4,
+       "Betclic": 4.65
       }
      },
      {
       "id": "11f8dde7b5944d106be79aee8c88f4db|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.909,
+      "fair": 3.893,
       "books": {
-       "Winamax": 3.55,
-       "Betclic": 3.43
+       "Winamax": 3.45,
+       "Betclic": 3.5
       }
      },
      {
       "id": "11f8dde7b5944d106be79aee8c88f4db|h2h|Leeds United",
       "pick": "Leeds United",
-      "fair": 1.802,
+      "fair": 1.81,
       "books": {
-       "Winamax": 1.66,
-       "Betclic": 1.63
+       "Winamax": 1.68,
+       "Betclic": 1.67
       }
      }
     ]
@@ -766,8 +721,8 @@
       "pick": "Everton",
       "fair": 4.863,
       "books": {
-       "Winamax": 4.1,
-       "Betclic": 4.4
+       "Winamax": 4.0,
+       "Betclic": 4.45
       }
      },
      {
@@ -775,8 +730,8 @@
       "pick": "Nul",
       "fair": 4.369,
       "books": {
-       "Winamax": 3.95,
-       "Betclic": 3.8
+       "Winamax": 3.9,
+       "Betclic": 3.98
       }
      },
      {
@@ -784,8 +739,8 @@
       "pick": "Manchester City",
       "fair": 1.768,
       "books": {
-       "Winamax": 1.58,
-       "Betclic": 1.56
+       "Winamax": 1.6,
+       "Betclic": 1.6
       }
      }
     ]
@@ -815,7 +770,7 @@
       "fair": 4.337,
       "books": {
        "Winamax": 3.9,
-       "Betclic": 3.78
+       "Betclic": 3.75
       }
      },
      {
@@ -824,7 +779,7 @@
       "fair": 1.691,
       "books": {
        "Winamax": 1.54,
-       "Betclic": 1.51
+       "Betclic": 1.52
       }
      }
     ]
@@ -845,7 +800,7 @@
       "fair": 3.85,
       "books": {
        "Winamax": 3.2,
-       "Betclic": 3.37
+       "Betclic": 3.35
       }
      },
      {
@@ -853,8 +808,8 @@
       "pick": "Nul",
       "fair": 4.06,
       "books": {
-       "Winamax": 3.6,
-       "Betclic": 3.53
+       "Winamax": 3.55,
+       "Betclic": 3.48
       }
      },
      {
@@ -862,8 +817,8 @@
       "pick": "Bournemouth",
       "fair": 2.025,
       "books": {
-       "Winamax": 1.82,
-       "Betclic": 1.82
+       "Winamax": 1.84,
+       "Betclic": 1.84
       }
      }
     ]
@@ -883,8 +838,8 @@
       "pick": "Coventry City",
       "fair": 4.02,
       "books": {
-       "Winamax": 3.45,
-       "Betclic": 3.63
+       "Winamax": 3.35,
+       "Betclic": 3.53
       }
      },
      {
@@ -892,8 +847,8 @@
       "pick": "Nul",
       "fair": 4.283,
       "books": {
-       "Winamax": 3.75,
-       "Betclic": 3.63
+       "Winamax": 3.7,
+       "Betclic": 3.58
       }
      },
      {
@@ -901,8 +856,8 @@
       "pick": "Brentford",
       "fair": 1.931,
       "books": {
-       "Winamax": 1.74,
-       "Betclic": 1.73
+       "Winamax": 1.76,
+       "Betclic": 1.76
       }
      }
     ]
@@ -920,28 +875,28 @@
      {
       "id": "f75d58e41afc77de7f5e1fbf892a579d|h2h|Manchester United",
       "pick": "Manchester United",
-      "fair": 1.77,
+      "fair": 1.725,
       "books": {
-       "Winamax": 1.58,
-       "Betclic": 1.56
+       "Winamax": 1.54,
+       "Betclic": 1.52
       }
      },
      {
       "id": "f75d58e41afc77de7f5e1fbf892a579d|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.214,
+      "fair": 4.293,
       "books": {
-       "Winamax": 3.8,
-       "Betclic": 3.7
+       "Winamax": 3.85,
+       "Betclic": 3.75
       }
      },
      {
       "id": "f75d58e41afc77de7f5e1fbf892a579d|h2h|Sunderland",
       "pick": "Sunderland",
-      "fair": 5.057,
+      "fair": 5.334,
       "books": {
-       "Winamax": 4.4,
-       "Betclic": 4.6
+       "Winamax": 4.6,
+       "Betclic": 4.85
       }
      }
     ]
@@ -959,25 +914,25 @@
      {
       "id": "7173e037440dfe4d2677523af25d7a9c|h2h|Newcastle United",
       "pick": "Newcastle United",
-      "fair": 2.223,
+      "fair": 2.23,
       "books": {
        "Winamax": 1.98,
-       "Betclic": 1.96
+       "Betclic": 1.97
       }
      },
      {
       "id": "7173e037440dfe4d2677523af25d7a9c|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.806,
+      "fair": 3.779,
       "books": {
-       "Winamax": 3.45,
+       "Winamax": 3.4,
        "Betclic": 3.35
       }
      },
      {
       "id": "7173e037440dfe4d2677523af25d7a9c|h2h|Nottingham Forest",
       "pick": "Nottingham Forest",
-      "fair": 3.481,
+      "fair": 3.486,
       "books": {
        "Winamax": 3.0,
        "Betclic": 3.1
@@ -998,28 +953,28 @@
      {
       "id": "3a22512dccf13c475e6592e80fc898e3|h2h|Aston Villa",
       "pick": "Aston Villa",
-      "fair": 2.82,
+      "fair": 2.786,
       "books": {
-       "Winamax": 2.45,
-       "Betclic": 2.6
+       "Winamax": 2.35,
+       "Betclic": 2.5
       }
      },
      {
       "id": "3a22512dccf13c475e6592e80fc898e3|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.204,
+      "fair": 4.231,
       "books": {
        "Winamax": 3.7,
-       "Betclic": 3.63
+       "Betclic": 3.6
       }
      },
      {
       "id": "3a22512dccf13c475e6592e80fc898e3|h2h|Liverpool",
       "pick": "Liverpool",
-      "fair": 2.453,
+      "fair": 2.471,
       "books": {
-       "Winamax": 2.1,
-       "Betclic": 2.13
+       "Winamax": 2.15,
+       "Betclic": 2.2
       }
      }
     ]
@@ -1037,25 +992,25 @@
      {
       "id": "9c2249676e25040a6e28e430b8067ed3|h2h|Ipswich Town",
       "pick": "Ipswich Town",
-      "fair": 4.554,
+      "fair": 4.511,
       "books": {
        "Winamax": 3.9,
-       "Betclic": 4.1
+       "Betclic": 4.15
       }
      },
      {
       "id": "9c2249676e25040a6e28e430b8067ed3|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.522,
+      "fair": 4.501,
       "books": {
        "Winamax": 3.95,
-       "Betclic": 3.83
+       "Betclic": 3.85
       }
      },
      {
       "id": "9c2249676e25040a6e28e430b8067ed3|h2h|Chelsea",
       "pick": "Chelsea",
-      "fair": 1.788,
+      "fair": 1.798,
       "books": {
        "Winamax": 1.6,
        "Betclic": 1.59
@@ -1416,6 +1371,45 @@
    }
   },
   {
+   "event": "4702c08839779282168d2aa43c5574e3",
+   "sport_key": "soccer_spain_la_liga",
+   "sport": "La Liga - Spain",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "start": "2027-01-02T20:00:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "4702c08839779282168d2aa43c5574e3|h2h|Espanyol",
+      "pick": "Espanyol",
+      "fair": 10.608,
+      "books": {
+       "Winamax": 8.0,
+       "Betclic": 8.75
+      }
+     },
+     {
+      "id": "4702c08839779282168d2aa43c5574e3|h2h|Draw",
+      "pick": "Nul",
+      "fair": 6.909,
+      "books": {
+       "Winamax": 6.5,
+       "Betclic": 6.0
+      }
+     },
+     {
+      "id": "4702c08839779282168d2aa43c5574e3|h2h|Barcelona",
+      "pick": "Barcelona",
+      "fair": 1.314,
+      "books": {
+       "Winamax": 1.22,
+       "Betclic": 1.19
+      }
+     }
+    ]
+   }
+  },
+  {
    "event": "21f498137d04d93d35bf418f2a99467a",
    "sport_key": "soccer_france_ligue_one",
    "sport": "Ligue 1 - France",
@@ -1430,7 +1424,7 @@
       "fair": 2.047,
       "books": {
        "Winamax": 1.88,
-       "Betclic": 1.84
+       "Betclic": 1.85
       }
      },
      {
@@ -1439,7 +1433,7 @@
       "fair": 3.895,
       "books": {
        "Winamax": 3.6,
-       "Betclic": 3.47
+       "Betclic": 3.48
       }
      },
      {
@@ -1447,8 +1441,8 @@
       "pick": "Nice",
       "fair": 3.926,
       "books": {
-       "Winamax": 3.4,
-       "Betclic": 3.47
+       "Winamax": 3.45,
+       "Betclic": 3.42
       }
      }
     ]
@@ -1466,28 +1460,28 @@
      {
       "id": "4090dc4cb10ca182aaeceebaf1ec4eea|h2h|Toulouse",
       "pick": "Toulouse",
-      "fair": 1.581,
+      "fair": 1.598,
       "books": {
-       "Winamax": 1.46,
-       "Betclic": 1.41
+       "Winamax": 1.47,
+       "Betclic": 1.42
       }
      },
      {
       "id": "4090dc4cb10ca182aaeceebaf1ec4eea|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.827,
+      "fair": 4.763,
       "books": {
-       "Winamax": 4.6,
-       "Betclic": 4.35
+       "Winamax": 4.5,
+       "Betclic": 4.3
       }
      },
      {
       "id": "4090dc4cb10ca182aaeceebaf1ec4eea|h2h|Angers",
       "pick": "Angers",
-      "fair": 6.239,
+      "fair": 6.087,
       "books": {
-       "Winamax": 5.4,
-       "Betclic": 5.6
+       "Winamax": 5.3,
+       "Betclic": 5.5
       }
      }
     ]
@@ -1572,45 +1566,6 @@
    }
   },
   {
-   "event": "4702c08839779282168d2aa43c5574e3",
-   "sport_key": "soccer_spain_la_liga",
-   "sport": "La Liga - Spain",
-   "home": "Espanyol",
-   "away": "Barcelona",
-   "start": "2027-01-02T20:00:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "4702c08839779282168d2aa43c5574e3|h2h|Espanyol",
-      "pick": "Espanyol",
-      "fair": 10.608,
-      "books": {
-       "Winamax": 8.0,
-       "Betclic": 8.75
-      }
-     },
-     {
-      "id": "4702c08839779282168d2aa43c5574e3|h2h|Draw",
-      "pick": "Nul",
-      "fair": 6.909,
-      "books": {
-       "Winamax": 6.5,
-       "Betclic": 6.0
-      }
-     },
-     {
-      "id": "4702c08839779282168d2aa43c5574e3|h2h|Barcelona",
-      "pick": "Barcelona",
-      "fair": 1.314,
-      "books": {
-       "Winamax": 1.22,
-       "Betclic": 1.19
-      }
-     }
-    ]
-   }
-  },
-  {
    "event": "4a44ba4af189b53114dec27d2732e98e",
    "sport_key": "soccer_italy_serie_a",
    "sport": "Serie A - Italy",
@@ -1689,45 +1644,6 @@
    }
   },
   {
-   "event": "16d4202a7f755779fa815ff5d73699b1",
-   "sport_key": "soccer_france_ligue_one",
-   "sport": "Ligue 1 - France",
-   "home": "Le Mans FC",
-   "away": "Lyon",
-   "start": "2027-01-03T14:00:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "16d4202a7f755779fa815ff5d73699b1|h2h|Le Mans FC",
-      "pick": "Le Mans FC",
-      "fair": 4.163,
-      "books": {
-       "Winamax": 3.65,
-       "Betclic": 3.68
-      }
-     },
-     {
-      "id": "16d4202a7f755779fa815ff5d73699b1|h2h|Draw",
-      "pick": "Nul",
-      "fair": 3.764,
-      "books": {
-       "Winamax": 3.55,
-       "Betclic": 3.38
-      }
-     },
-     {
-      "id": "16d4202a7f755779fa815ff5d73699b1|h2h|Lyon",
-      "pick": "Lyon",
-      "fair": 2.024,
-      "books": {
-       "Winamax": 1.86,
-       "Betclic": 1.81
-      }
-     }
-    ]
-   }
-  },
-  {
    "event": "59cacc326bd8d731bcd2319bd9a58cd2",
    "sport_key": "soccer_italy_serie_a",
    "sport": "Serie A - Italy",
@@ -1800,6 +1716,45 @@
       "books": {
        "Winamax": 8.0,
        "Betclic": 8.25
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "16d4202a7f755779fa815ff5d73699b1",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "Le Mans FC",
+   "away": "Lyon",
+   "start": "2027-01-03T14:00:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "16d4202a7f755779fa815ff5d73699b1|h2h|Le Mans FC",
+      "pick": "Le Mans FC",
+      "fair": 4.163,
+      "books": {
+       "Winamax": 3.65,
+       "Betclic": 3.68
+      }
+     },
+     {
+      "id": "16d4202a7f755779fa815ff5d73699b1|h2h|Draw",
+      "pick": "Nul",
+      "fair": 3.764,
+      "books": {
+       "Winamax": 3.55,
+       "Betclic": 3.38
+      }
+     },
+     {
+      "id": "16d4202a7f755779fa815ff5d73699b1|h2h|Lyon",
+      "pick": "Lyon",
+      "fair": 2.024,
+      "books": {
+       "Winamax": 1.86,
+       "Betclic": 1.81
       }
      }
     ]
@@ -2040,45 +1995,6 @@
    }
   },
   {
-   "event": "38cfbed2cdabbe641819359c89c516a3",
-   "sport_key": "soccer_france_ligue_one",
-   "sport": "Ligue 1 - France",
-   "home": "RC Lens",
-   "away": "Paris Saint Germain",
-   "start": "2027-01-03T19:45:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "38cfbed2cdabbe641819359c89c516a3|h2h|RC Lens",
-      "pick": "RC Lens",
-      "fair": 4.872,
-      "books": {
-       "Winamax": 4.1,
-       "Betclic": 4.35
-      }
-     },
-     {
-      "id": "38cfbed2cdabbe641819359c89c516a3|h2h|Draw",
-      "pick": "Nul",
-      "fair": 4.724,
-      "books": {
-       "Winamax": 4.4,
-       "Betclic": 4.2
-      }
-     },
-     {
-      "id": "38cfbed2cdabbe641819359c89c516a3|h2h|Paris Saint Germain",
-      "pick": "Paris Saint Germain",
-      "fair": 1.715,
-      "books": {
-       "Winamax": 1.56,
-       "Betclic": 1.53
-      }
-     }
-    ]
-   }
-  },
-  {
    "event": "b55726d50de69aed81b7f557d280e5fe",
    "sport_key": "soccer_italy_serie_a",
    "sport": "Serie A - Italy",
@@ -2112,6 +2028,45 @@
       "books": {
        "Winamax": 2.05,
        "Betclic": 1.98
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "38cfbed2cdabbe641819359c89c516a3",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "RC Lens",
+   "away": "Paris Saint Germain",
+   "start": "2027-01-03T19:45:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "38cfbed2cdabbe641819359c89c516a3|h2h|RC Lens",
+      "pick": "RC Lens",
+      "fair": 4.872,
+      "books": {
+       "Winamax": 4.1,
+       "Betclic": 4.35
+      }
+     },
+     {
+      "id": "38cfbed2cdabbe641819359c89c516a3|h2h|Draw",
+      "pick": "Nul",
+      "fair": 4.724,
+      "books": {
+       "Winamax": 4.4,
+       "Betclic": 4.2
+      }
+     },
+     {
+      "id": "38cfbed2cdabbe641819359c89c516a3|h2h|Paris Saint Germain",
+      "pick": "Paris Saint Germain",
+      "fair": 1.715,
+      "books": {
+       "Winamax": 1.56,
+       "Betclic": 1.53
       }
      }
     ]
@@ -3672,6 +3627,357 @@
       "books": {
        "Winamax": 2.3,
        "Betclic": 2.45
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "4bd5add1e904b8ebfe7a13c182e49885",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "Marseille",
+   "away": "Lille",
+   "start": "2027-01-15T19:45:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "4bd5add1e904b8ebfe7a13c182e49885|h2h|Marseille",
+      "pick": "Marseille",
+      "fair": 2.439,
+      "books": {
+       "Winamax": 2.1,
+       "Betclic": 2.1
+      }
+     },
+     {
+      "id": "4bd5add1e904b8ebfe7a13c182e49885|h2h|Draw",
+      "pick": "Nul",
+      "fair": 3.56,
+      "books": {
+       "Winamax": 3.2,
+       "Betclic": 3.25
+      }
+     },
+     {
+      "id": "4bd5add1e904b8ebfe7a13c182e49885|h2h|Lille",
+      "pick": "Lille",
+      "fair": 3.235,
+      "books": {
+       "Winamax": 2.6,
+       "Betclic": 2.78
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "cb46f36ba9bbb1115046ed1b9e54fca2",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "Angers",
+   "away": "Paris Saint Germain",
+   "start": "2027-01-16T16:15:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "cb46f36ba9bbb1115046ed1b9e54fca2|h2h|Angers",
+      "pick": "Angers",
+      "fair": 13.213,
+      "books": {
+       "Winamax": 9.0,
+       "Betclic": 11.5
+      }
+     },
+     {
+      "id": "cb46f36ba9bbb1115046ed1b9e54fca2|h2h|Draw",
+      "pick": "Nul",
+      "fair": 8.59,
+      "books": {
+       "Winamax": 6.5,
+       "Betclic": 6.6
+      }
+     },
+     {
+      "id": "cb46f36ba9bbb1115046ed1b9e54fca2|h2h|Paris Saint Germain",
+      "pick": "Paris Saint Germain",
+      "fair": 1.238,
+      "books": {
+       "Winamax": 1.12,
+       "Betclic": 1.11
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "553e683d5255452e1593afd537372144",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "Auxerre",
+   "away": "Troyes",
+   "start": "2027-01-16T19:45:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "553e683d5255452e1593afd537372144|h2h|Auxerre",
+      "pick": "Auxerre",
+      "fair": 2.72,
+      "books": {
+       "Winamax": 2.4,
+       "Betclic": 2.53
+      }
+     },
+     {
+      "id": "553e683d5255452e1593afd537372144|h2h|Draw",
+      "pick": "Nul",
+      "fair": 3.798,
+      "books": {
+       "Winamax": 3.2,
+       "Betclic": 3.27
+      }
+     },
+     {
+      "id": "553e683d5255452e1593afd537372144|h2h|Troyes",
+      "pick": "Troyes",
+      "fair": 2.71,
+      "books": {
+       "Winamax": 2.25,
+       "Betclic": 2.28
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "511aac4df01160dd6637e5482ed86383",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "Nice",
+   "away": "Le Havre",
+   "start": "2027-01-16T19:45:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "511aac4df01160dd6637e5482ed86383|h2h|Nice",
+      "pick": "Nice",
+      "fair": 1.632,
+      "books": {
+       "Winamax": 1.5,
+       "Betclic": 1.49
+      }
+     },
+     {
+      "id": "511aac4df01160dd6637e5482ed86383|h2h|Draw",
+      "pick": "Nul",
+      "fair": 4.643,
+      "books": {
+       "Winamax": 3.8,
+       "Betclic": 3.88
+      }
+     },
+     {
+      "id": "511aac4df01160dd6637e5482ed86383|h2h|Le Havre",
+      "pick": "Le Havre",
+      "fair": 5.822,
+      "books": {
+       "Winamax": 4.2,
+       "Betclic": 4.7
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "6df3e17649b843389190f5942c98414c",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "Strasbourg",
+   "away": "Le Mans FC",
+   "start": "2027-01-16T19:45:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "6df3e17649b843389190f5942c98414c|h2h|Strasbourg",
+      "pick": "Strasbourg",
+      "fair": 1.808,
+      "books": {
+       "Winamax": 1.68,
+       "Betclic": 1.68
+      }
+     },
+     {
+      "id": "6df3e17649b843389190f5942c98414c|h2h|Draw",
+      "pick": "Nul",
+      "fair": 4.111,
+      "books": {
+       "Winamax": 3.45,
+       "Betclic": 3.5
+      }
+     },
+     {
+      "id": "6df3e17649b843389190f5942c98414c|h2h|Le Mans FC",
+      "pick": "Le Mans FC",
+      "fair": 4.909,
+      "books": {
+       "Winamax": 3.55,
+       "Betclic": 3.85
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "ff7f5706ece834d34fbff341d9cbc04e",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "Rennes",
+   "away": "RC Lens",
+   "start": "2027-01-16T19:45:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "ff7f5706ece834d34fbff341d9cbc04e|h2h|Rennes",
+      "pick": "Rennes",
+      "fair": 2.23,
+      "books": {
+       "Winamax": 1.94,
+       "Betclic": 2.0
+      }
+     },
+     {
+      "id": "ff7f5706ece834d34fbff341d9cbc04e|h2h|Draw",
+      "pick": "Nul",
+      "fair": 4.093,
+      "books": {
+       "Winamax": 3.5,
+       "Betclic": 3.58
+      }
+     },
+     {
+      "id": "ff7f5706ece834d34fbff341d9cbc04e|h2h|RC Lens",
+      "pick": "RC Lens",
+      "fair": 3.255,
+      "books": {
+       "Winamax": 2.55,
+       "Betclic": 2.78
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "c12d70bdcf91c085276f16d4bcd0e6a1",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "Paris FC",
+   "away": "Toulouse",
+   "start": "2027-01-17T14:00:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "c12d70bdcf91c085276f16d4bcd0e6a1|h2h|Paris FC",
+      "pick": "Paris FC",
+      "fair": 1.767,
+      "books": {
+       "Winamax": 1.62,
+       "Betclic": 1.64
+      }
+     },
+     {
+      "id": "c12d70bdcf91c085276f16d4bcd0e6a1|h2h|Draw",
+      "pick": "Nul",
+      "fair": 4.48,
+      "books": {
+       "Winamax": 3.6,
+       "Betclic": 3.68
+      }
+     },
+     {
+      "id": "c12d70bdcf91c085276f16d4bcd0e6a1|h2h|Toulouse",
+      "pick": "Toulouse",
+      "fair": 4.743,
+      "books": {
+       "Winamax": 3.55,
+       "Betclic": 3.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "296dabe912818487b898c2d59f082a78",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "AS Monaco",
+   "away": "Brest",
+   "start": "2027-01-17T16:15:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "296dabe912818487b898c2d59f082a78|h2h|AS Monaco",
+      "pick": "AS Monaco",
+      "fair": 1.78,
+      "books": {
+       "Winamax": 1.52,
+       "Betclic": 1.52
+      }
+     },
+     {
+      "id": "296dabe912818487b898c2d59f082a78|h2h|Draw",
+      "pick": "Nul",
+      "fair": 4.319,
+      "books": {
+       "Winamax": 3.75,
+       "Betclic": 3.83
+      }
+     },
+     {
+      "id": "296dabe912818487b898c2d59f082a78|h2h|Brest",
+      "pick": "Brest",
+      "fair": 4.835,
+      "books": {
+       "Winamax": 4.0,
+       "Betclic": 4.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "f69bcbb10d453d6a3c5305de798748d5",
+   "sport_key": "soccer_france_ligue_one",
+   "sport": "Ligue 1 - France",
+   "home": "Lyon",
+   "away": "Lorient",
+   "start": "2027-01-17T19:45:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "f69bcbb10d453d6a3c5305de798748d5|h2h|Lyon",
+      "pick": "Lyon",
+      "fair": 1.92,
+      "books": {
+       "Winamax": 1.6,
+       "Betclic": 1.59
+      }
+     },
+     {
+      "id": "f69bcbb10d453d6a3c5305de798748d5|h2h|Draw",
+      "pick": "Nul",
+      "fair": 3.851,
+      "books": {
+       "Winamax": 3.45,
+       "Betclic": 3.5
+      }
+     },
+     {
+      "id": "f69bcbb10d453d6a3c5305de798748d5|h2h|Lorient",
+      "pick": "Lorient",
+      "fair": 4.554,
+      "books": {
+       "Winamax": 4.1,
+       "Betclic": 4.45
       }
      }
     ]
