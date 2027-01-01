@@ -1,284 +1,14 @@
 {
- "updated": "2026-12-31T16:03:21.959381+00:00",
- "credits_left": 92,
+ "updated": "2027-01-01T08:58:20.158360+00:00",
+ "credits_left": 492,
  "last_scan": [
-  "soccer_uefa_champs_league",
-  "basketball_nba",
-  "soccer_epl",
-  "soccer_france_ligue_one"
+  "soccer_germany_bundesliga",
+  "soccer_italy_serie_a",
+  "soccer_spain_la_liga",
+  "soccer_uefa_champs_league"
  ],
  "values": [],
  "matches": [
-  {
-   "event": "387a0bb14c3c956ac5d8064d804c8442",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Charlotte Hornets",
-   "away": "San Antonio Spurs",
-   "start": "2026-12-31T18:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "387a0bb14c3c956ac5d8064d804c8442|h2h|Charlotte Hornets",
-      "pick": "Charlotte Hornets",
-      "fair": 4.211,
-      "books": {
-       "Winamax": 3.75,
-       "Betclic": 3.78
-      }
-     },
-     {
-      "id": "387a0bb14c3c956ac5d8064d804c8442|h2h|San Antonio Spurs",
-      "pick": "San Antonio Spurs",
-      "fair": 1.311,
-      "books": {
-       "Winamax": 1.25,
-       "Betclic": 1.26
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "1cb16ad5e5d0dd34d9655220b5be52a7",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Atlanta Hawks",
-   "away": "Milwaukee Bucks",
-   "start": "2026-12-31T20:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "1cb16ad5e5d0dd34d9655220b5be52a7|h2h|Atlanta Hawks",
-      "pick": "Atlanta Hawks",
-      "fair": 1.289,
-      "books": {
-       "Winamax": 1.22,
-       "Betclic": 1.22
-      }
-     },
-     {
-      "id": "1cb16ad5e5d0dd34d9655220b5be52a7|h2h|Milwaukee Bucks",
-      "pick": "Milwaukee Bucks",
-      "fair": 4.464,
-      "books": {
-       "Winamax": 4.1,
-       "Betclic": 4.15
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "66abf40b523ff6a4121e1f6b3576635e",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Cleveland Cavaliers",
-   "away": "Los Angeles Clippers",
-   "start": "2026-12-31T20:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "66abf40b523ff6a4121e1f6b3576635e|h2h|Cleveland Cavaliers",
-      "pick": "Cleveland Cavaliers",
-      "fair": 1.244,
-      "books": {
-       "Winamax": 1.18,
-       "Betclic": 1.17
-      }
-     },
-     {
-      "id": "66abf40b523ff6a4121e1f6b3576635e|h2h|Los Angeles Clippers",
-      "pick": "Los Angeles Clippers",
-      "fair": 5.092,
-      "books": {
-       "Winamax": 4.6,
-       "Betclic": 4.9
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "d1a909f847c9085dbe2bc5f154f47fe5",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Indiana Pacers",
-   "away": "Orlando Magic",
-   "start": "2026-12-31T20:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "d1a909f847c9085dbe2bc5f154f47fe5|h2h|Indiana Pacers",
-      "pick": "Indiana Pacers",
-      "fair": 1.824,
-      "books": {
-       "Winamax": 1.72,
-       "Betclic": 1.71
-      }
-     },
-     {
-      "id": "d1a909f847c9085dbe2bc5f154f47fe5|h2h|Orlando Magic",
-      "pick": "Orlando Magic",
-      "fair": 2.213,
-      "books": {
-       "Winamax": 2.05,
-       "Betclic": 2.1
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "ca33b55d99e905c3ed048ef900ce25c4",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Minnesota Timberwolves",
-   "away": "Denver Nuggets",
-   "start": "2026-12-31T21:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "ca33b55d99e905c3ed048ef900ce25c4|h2h|Minnesota Timberwolves",
-      "pick": "Minnesota Timberwolves",
-      "fair": 2.137,
-      "books": {
-       "Winamax": 2.0,
-       "Betclic": 2.07
-      }
-     },
-     {
-      "id": "ca33b55d99e905c3ed048ef900ce25c4|h2h|Denver Nuggets",
-      "pick": "Denver Nuggets",
-      "fair": 1.88,
-      "books": {
-       "Winamax": 1.74,
-       "Betclic": 1.73
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "b7ccf8b2dade04b0ca055b43a1591b9b",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Sacramento Kings",
-   "away": "Brooklyn Nets",
-   "start": "2026-12-31T23:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "b7ccf8b2dade04b0ca055b43a1591b9b|h2h|Sacramento Kings",
-      "pick": "Sacramento Kings",
-      "fair": 2.701,
-      "books": {
-       "Winamax": 2.6,
-       "Betclic": 2.6
-      }
-     },
-     {
-      "id": "b7ccf8b2dade04b0ca055b43a1591b9b|h2h|Brooklyn Nets",
-      "pick": "Brooklyn Nets",
-      "fair": 1.588,
-      "books": {
-       "Winamax": 1.5,
-       "Betclic": 1.48
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "676fea61db81a60da331758e3f6c434b",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "New Orleans Pelicans",
-   "away": "Los Angeles Lakers",
-   "start": "2027-01-01T01:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "676fea61db81a60da331758e3f6c434b|h2h|New Orleans Pelicans",
-      "pick": "New Orleans Pelicans",
-      "fair": 5.294,
-      "books": {
-       "Winamax": 5.0,
-       "Betclic": 4.9
-      }
-     },
-     {
-      "id": "676fea61db81a60da331758e3f6c434b|h2h|Los Angeles Lakers",
-      "pick": "Los Angeles Lakers",
-      "fair": 1.233,
-      "books": {
-       "Winamax": 1.18,
-       "Betclic": 1.17
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "8d621fd7ab8d2863f8d1423ea8953741",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Oklahoma City Thunder",
-   "away": "Miami Heat",
-   "start": "2027-01-01T01:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "8d621fd7ab8d2863f8d1423ea8953741|h2h|Oklahoma City Thunder",
-      "pick": "Oklahoma City Thunder",
-      "fair": 1.862,
-      "books": {
-       "Winamax": 1.74,
-       "Betclic": 1.72
-      }
-     },
-     {
-      "id": "8d621fd7ab8d2863f8d1423ea8953741|h2h|Miami Heat",
-      "pick": "Miami Heat",
-      "fair": 2.16,
-      "books": {
-       "Winamax": 2.05,
-       "Betclic": 2.1
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "3d321437ea99e86cb237f71333fad8fc",
-   "sport_key": "basketball_nba",
-   "sport": "NBA",
-   "home": "Phoenix Suns",
-   "away": "New York Knicks",
-   "start": "2027-01-01T02:10:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "3d321437ea99e86cb237f71333fad8fc|h2h|Phoenix Suns",
-      "pick": "Phoenix Suns",
-      "fair": 2.264,
-      "books": {
-       "Winamax": 2.1,
-       "Betclic": 2.13
-      }
-     },
-     {
-      "id": "3d321437ea99e86cb237f71333fad8fc|h2h|New York Knicks",
-      "pick": "New York Knicks",
-      "fair": 1.791,
-      "books": {
-       "Winamax": 1.7,
-       "Betclic": 1.69
-      }
-     }
-    ]
-   }
-  },
   {
    "event": "13207f9928ae7f8b9c7649a7cd22d9db",
    "sport_key": "soccer_epl",
@@ -330,28 +60,28 @@
      {
       "id": "af77ba575e7ab544baf7f063b89d1d3c|h2h|Cagliari",
       "pick": "Cagliari",
-      "fair": 2.863,
+      "fair": 2.831,
       "books": {
        "Winamax": 2.6,
-       "Betclic": 2.5
+       "Betclic": 2.58
       }
      },
      {
       "id": "af77ba575e7ab544baf7f063b89d1d3c|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.089,
+      "fair": 3.139,
       "books": {
-       "Winamax": 3.05,
-       "Betclic": 2.93
+       "Winamax": 3.0,
+       "Betclic": 2.97
       }
      },
      {
       "id": "af77ba575e7ab544baf7f063b89d1d3c|h2h|Genoa",
       "pick": "Genoa",
-      "fair": 3.058,
+      "fair": 3.047,
       "books": {
-       "Winamax": 2.8,
-       "Betclic": 2.78
+       "Winamax": 2.75,
+       "Betclic": 2.8
       }
      }
     ]
@@ -408,28 +138,28 @@
      {
       "id": "ff08e916069f446df13d7d0f27d89022|h2h|Rayo Vallecano",
       "pick": "Rayo Vallecano",
-      "fair": 5.133,
+      "fair": 5.152,
       "books": {
        "Winamax": 4.5,
-       "Betclic": 4.55
+       "Betclic": 4.6
       }
      },
      {
       "id": "ff08e916069f446df13d7d0f27d89022|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.245,
+      "fair": 4.233,
       "books": {
        "Winamax": 3.95,
-       "Betclic": 3.8
+       "Betclic": 3.93
       }
      },
      {
       "id": "ff08e916069f446df13d7d0f27d89022|h2h|Atlético Madrid",
       "pick": "Atlético Madrid",
-      "fair": 1.756,
+      "fair": 1.755,
       "books": {
        "Winamax": 1.64,
-       "Betclic": 1.62
+       "Betclic": 1.64
       }
      }
     ]
@@ -447,27 +177,27 @@
      {
       "id": "19cd4e77eb4b0ccc0a46af26273d2cc6|h2h|Fiorentina",
       "pick": "Fiorentina",
-      "fair": 3.608,
+      "fair": 3.746,
       "books": {
-       "Winamax": 3.25,
-       "Betclic": 3.35
+       "Winamax": 3.35,
+       "Betclic": 3.53
       }
      },
      {
       "id": "19cd4e77eb4b0ccc0a46af26273d2cc6|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.082,
+      "fair": 4.148,
       "books": {
        "Winamax": 3.9,
-       "Betclic": 3.7
+       "Betclic": 3.78
       }
      },
      {
       "id": "19cd4e77eb4b0ccc0a46af26273d2cc6|h2h|Lazio",
       "pick": "Lazio",
-      "fair": 2.093,
+      "fair": 2.033,
       "books": {
-       "Winamax": 1.92,
+       "Winamax": 1.88,
        "Betclic": 1.88
       }
      }
@@ -486,28 +216,28 @@
      {
       "id": "cfbcaad691a9bb0dd489b71b3e36af54|h2h|Torino",
       "pick": "Torino",
-      "fair": 2.382,
+      "fair": 2.4,
       "books": {
        "Winamax": 2.2,
-       "Betclic": 2.15
+       "Betclic": 2.22
       }
      },
      {
       "id": "cfbcaad691a9bb0dd489b71b3e36af54|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.382,
+      "fair": 3.358,
       "books": {
        "Winamax": 3.25,
-       "Betclic": 3.17
+       "Betclic": 3.22
       }
      },
      {
       "id": "cfbcaad691a9bb0dd489b71b3e36af54|h2h|Venezia",
       "pick": "Venezia",
-      "fair": 3.516,
+      "fair": 3.502,
       "books": {
        "Winamax": 3.15,
-       "Betclic": 3.12
+       "Betclic": 3.15
       }
      }
     ]
@@ -720,28 +450,28 @@
      {
       "id": "c2478bdbc2c0590f4acf60d1cc4c0f04|h2h|Levante",
       "pick": "Levante",
-      "fair": 2.773,
+      "fair": 2.784,
       "books": {
        "Winamax": 2.5,
-       "Betclic": 2.43
+       "Betclic": 2.5
       }
      },
      {
       "id": "c2478bdbc2c0590f4acf60d1cc4c0f04|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.443,
+      "fair": 3.382,
       "books": {
-       "Winamax": 3.35,
+       "Winamax": 3.3,
        "Betclic": 3.25
       }
      },
      {
       "id": "c2478bdbc2c0590f4acf60d1cc4c0f04|h2h|Valencia",
       "pick": "Valencia",
-      "fair": 2.866,
+      "fair": 2.897,
       "books": {
        "Winamax": 2.6,
-       "Betclic": 2.63
+       "Betclic": 2.68
       }
      }
     ]
@@ -798,67 +528,28 @@
      {
       "id": "548e3a827dcbe0ca258fc8b87c6cf651|h2h|AS Roma",
       "pick": "AS Roma",
-      "fair": 1.512,
+      "fair": 1.542,
       "books": {
-       "Winamax": 1.41,
-       "Betclic": 1.41
+       "Winamax": 1.42,
+       "Betclic": 1.44
       }
      },
      {
       "id": "548e3a827dcbe0ca258fc8b87c6cf651|h2h|Draw",
       "pick": "Nul",
-      "fair": 5.84,
+      "fair": 5.703,
       "books": {
        "Winamax": 5.5,
-       "Betclic": 5.1
+       "Betclic": 5.25
       }
      },
      {
       "id": "548e3a827dcbe0ca258fc8b87c6cf651|h2h|Frosinone",
       "pick": "Frosinone",
-      "fair": 5.975,
+      "fair": 5.672,
       "books": {
-       "Winamax": 4.7,
+       "Winamax": 4.6,
        "Betclic": 5.1
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "34def6f4750119856258d02831d6c9ea",
-   "sport_key": "soccer_spain_la_liga",
-   "sport": "La Liga - Spain",
-   "home": "Real Sociedad",
-   "away": "CA Osasuna",
-   "start": "2027-01-02T17:30:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "34def6f4750119856258d02831d6c9ea|h2h|Real Sociedad",
-      "pick": "Real Sociedad",
-      "fair": 1.706,
-      "books": {
-       "Winamax": 1.58,
-       "Betclic": 1.57
-      }
-     },
-     {
-      "id": "34def6f4750119856258d02831d6c9ea|h2h|Draw",
-      "pick": "Nul",
-      "fair": 4.498,
-      "books": {
-       "Winamax": 4.3,
-       "Betclic": 4.05
-      }
-     },
-     {
-      "id": "34def6f4750119856258d02831d6c9ea|h2h|CA Osasuna",
-      "pick": "CA Osasuna",
-      "fair": 5.222,
-      "books": {
-       "Winamax": 4.5,
-       "Betclic": 4.6
       }
      }
     ]
@@ -904,6 +595,45 @@
    }
   },
   {
+   "event": "34def6f4750119856258d02831d6c9ea",
+   "sport_key": "soccer_spain_la_liga",
+   "sport": "La Liga - Spain",
+   "home": "Real Sociedad",
+   "away": "CA Osasuna",
+   "start": "2027-01-02T17:30:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "34def6f4750119856258d02831d6c9ea|h2h|Real Sociedad",
+      "pick": "Real Sociedad",
+      "fair": 1.653,
+      "books": {
+       "Winamax": 1.58,
+       "Betclic": 1.57
+      }
+     },
+     {
+      "id": "34def6f4750119856258d02831d6c9ea|h2h|Draw",
+      "pick": "Nul",
+      "fair": 4.67,
+      "books": {
+       "Winamax": 4.3,
+       "Betclic": 4.2
+      }
+     },
+     {
+      "id": "34def6f4750119856258d02831d6c9ea|h2h|CA Osasuna",
+      "pick": "CA Osasuna",
+      "fair": 5.527,
+      "books": {
+       "Winamax": 4.5,
+       "Betclic": 4.9
+      }
+     }
+    ]
+   }
+  },
+  {
    "event": "c56867f3f674ea9250a42bfb53903091",
    "sport_key": "soccer_italy_serie_a",
    "sport": "Serie A - Italy",
@@ -915,67 +645,28 @@
      {
       "id": "c56867f3f674ea9250a42bfb53903091|h2h|Monza",
       "pick": "Monza",
-      "fair": 4.848,
+      "fair": 4.484,
       "books": {
-       "Winamax": 4.2,
-       "Betclic": 4.35
+       "Winamax": 4.0,
+       "Betclic": 4.2
       }
      },
      {
       "id": "c56867f3f674ea9250a42bfb53903091|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.949,
+      "fair": 3.958,
       "books": {
-       "Winamax": 3.85,
+       "Winamax": 3.75,
        "Betclic": 3.68
       }
      },
      {
       "id": "c56867f3f674ea9250a42bfb53903091|h2h|AC Milan",
       "pick": "AC Milan",
-      "fair": 1.85,
+      "fair": 1.907,
       "books": {
-       "Winamax": 1.72,
-       "Betclic": 1.67
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "4702c08839779282168d2aa43c5574e3",
-   "sport_key": "soccer_spain_la_liga",
-   "sport": "La Liga - Spain",
-   "home": "Espanyol",
-   "away": "Barcelona",
-   "start": "2027-01-02T20:00:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "4702c08839779282168d2aa43c5574e3|h2h|Espanyol",
-      "pick": "Espanyol",
-      "fair": 16.438,
-      "books": {
-       "Winamax": 13.0,
-       "Betclic": 11.75
-      }
-     },
-     {
-      "id": "4702c08839779282168d2aa43c5574e3|h2h|Draw",
-      "pick": "Nul",
-      "fair": 8.655,
-      "books": {
-       "Winamax": 8.0,
-       "Betclic": 7.25
-      }
-     },
-     {
-      "id": "4702c08839779282168d2aa43c5574e3|h2h|Barcelona",
-      "pick": "Barcelona",
-      "fair": 1.214,
-      "books": {
-       "Winamax": 1.15,
-       "Betclic": 1.14
+       "Winamax": 1.76,
+       "Betclic": 1.76
       }
      }
     ]
@@ -1138,6 +829,45 @@
    }
   },
   {
+   "event": "4702c08839779282168d2aa43c5574e3",
+   "sport_key": "soccer_spain_la_liga",
+   "sport": "La Liga - Spain",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "start": "2027-01-02T20:00:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "4702c08839779282168d2aa43c5574e3|h2h|Espanyol",
+      "pick": "Espanyol",
+      "fair": 16.28,
+      "books": {
+       "Winamax": 12.5,
+       "Betclic": 12.5
+      }
+     },
+     {
+      "id": "4702c08839779282168d2aa43c5574e3|h2h|Draw",
+      "pick": "Nul",
+      "fair": 8.587,
+      "books": {
+       "Winamax": 8.0,
+       "Betclic": 7.75
+      }
+     },
+     {
+      "id": "4702c08839779282168d2aa43c5574e3|h2h|Barcelona",
+      "pick": "Barcelona",
+      "fair": 1.216,
+      "books": {
+       "Winamax": 1.15,
+       "Betclic": 1.15
+      }
+     }
+    ]
+   }
+  },
+  {
    "event": "4a44ba4af189b53114dec27d2732e98e",
    "sport_key": "soccer_italy_serie_a",
    "sport": "Serie A - Italy",
@@ -1149,28 +879,28 @@
      {
       "id": "4a44ba4af189b53114dec27d2732e98e|h2h|Inter Milan",
       "pick": "Inter Milan",
-      "fair": 1.278,
+      "fair": 1.276,
       "books": {
-       "Winamax": 1.22,
-       "Betclic": 1.2
+       "Winamax": 1.21,
+       "Betclic": 1.19
       }
      },
      {
       "id": "4a44ba4af189b53114dec27d2732e98e|h2h|Draw",
       "pick": "Nul",
-      "fair": 7.897,
+      "fair": 7.938,
       "books": {
-       "Winamax": 7.0,
-       "Betclic": 6.4
+       "Winamax": 7.25,
+       "Betclic": 6.5
       }
      },
      {
       "id": "4a44ba4af189b53114dec27d2732e98e|h2h|Sassuolo",
       "pick": "Sassuolo",
-      "fair": 10.994,
+      "fair": 11.051,
       "books": {
        "Winamax": 8.5,
-       "Betclic": 9.25
+       "Betclic": 9.5
       }
      }
     ]
@@ -1188,106 +918,28 @@
      {
       "id": "53155e04237a95a51fdf43b877839d10|h2h|Villarreal",
       "pick": "Villarreal",
-      "fair": 1.971,
+      "fair": 1.96,
       "books": {
-       "Winamax": 1.86,
+       "Winamax": 1.84,
        "Betclic": 1.83
       }
      },
      {
       "id": "53155e04237a95a51fdf43b877839d10|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.107,
+      "fair": 4.157,
       "books": {
        "Winamax": 3.85,
-       "Betclic": 3.7
+       "Betclic": 3.73
       }
      },
      {
       "id": "53155e04237a95a51fdf43b877839d10|h2h|Sevilla",
       "pick": "Sevilla",
-      "fair": 4.014,
+      "fair": 4.013,
       "books": {
        "Winamax": 3.35,
        "Betclic": 3.53
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "59cacc326bd8d731bcd2319bd9a58cd2",
-   "sport_key": "soccer_italy_serie_a",
-   "sport": "Serie A - Italy",
-   "home": "Udinese",
-   "away": "Atalanta BC",
-   "start": "2027-01-03T14:00:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "59cacc326bd8d731bcd2319bd9a58cd2|h2h|Udinese",
-      "pick": "Udinese",
-      "fair": 3.618,
-      "books": {
-       "Winamax": 3.15,
-       "Betclic": 3.25
-      }
-     },
-     {
-      "id": "59cacc326bd8d731bcd2319bd9a58cd2|h2h|Draw",
-      "pick": "Nul",
-      "fair": 3.855,
-      "books": {
-       "Winamax": 3.7,
-       "Betclic": 3.5
-      }
-     },
-     {
-      "id": "59cacc326bd8d731bcd2319bd9a58cd2|h2h|Atalanta BC",
-      "pick": "Atalanta BC",
-      "fair": 2.154,
-      "books": {
-       "Winamax": 1.98,
-       "Betclic": 1.97
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "e38c9cf0c412a729c225fa2b844f4ee4",
-   "sport_key": "soccer_italy_serie_a",
-   "sport": "Serie A - Italy",
-   "home": "Como",
-   "away": "Lecce",
-   "start": "2027-01-03T14:00:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "e38c9cf0c412a729c225fa2b844f4ee4|h2h|Como",
-      "pick": "Como",
-      "fair": 1.319,
-      "books": {
-       "Winamax": 1.25,
-       "Betclic": 1.22
-      }
-     },
-     {
-      "id": "e38c9cf0c412a729c225fa2b844f4ee4|h2h|Draw",
-      "pick": "Nul",
-      "fair": 6.753,
-      "books": {
-       "Winamax": 6.25,
-       "Betclic": 5.75
-      }
-     },
-     {
-      "id": "e38c9cf0c412a729c225fa2b844f4ee4|h2h|Lecce",
-      "pick": "Lecce",
-      "fair": 10.638,
-      "books": {
-       "Winamax": 9.0,
-       "Betclic": 9.5
       }
      }
     ]
@@ -1372,6 +1024,84 @@
    }
   },
   {
+   "event": "59cacc326bd8d731bcd2319bd9a58cd2",
+   "sport_key": "soccer_italy_serie_a",
+   "sport": "Serie A - Italy",
+   "home": "Udinese",
+   "away": "Atalanta BC",
+   "start": "2027-01-03T14:00:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "59cacc326bd8d731bcd2319bd9a58cd2|h2h|Udinese",
+      "pick": "Udinese",
+      "fair": 3.628,
+      "books": {
+       "Winamax": 3.15,
+       "Betclic": 3.23
+      }
+     },
+     {
+      "id": "59cacc326bd8d731bcd2319bd9a58cd2|h2h|Draw",
+      "pick": "Nul",
+      "fair": 3.844,
+      "books": {
+       "Winamax": 3.65,
+       "Betclic": 3.48
+      }
+     },
+     {
+      "id": "59cacc326bd8d731bcd2319bd9a58cd2|h2h|Atalanta BC",
+      "pick": "Atalanta BC",
+      "fair": 2.154,
+      "books": {
+       "Winamax": 1.98,
+       "Betclic": 1.98
+      }
+     }
+    ]
+   }
+  },
+  {
+   "event": "e38c9cf0c412a729c225fa2b844f4ee4",
+   "sport_key": "soccer_italy_serie_a",
+   "sport": "Serie A - Italy",
+   "home": "Como",
+   "away": "Lecce",
+   "start": "2027-01-03T14:00:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "e38c9cf0c412a729c225fa2b844f4ee4|h2h|Como",
+      "pick": "Como",
+      "fair": 1.309,
+      "books": {
+       "Winamax": 1.25,
+       "Betclic": 1.21
+      }
+     },
+     {
+      "id": "e38c9cf0c412a729c225fa2b844f4ee4|h2h|Draw",
+      "pick": "Nul",
+      "fair": 6.879,
+      "books": {
+       "Winamax": 6.25,
+       "Betclic": 5.9
+      }
+     },
+     {
+      "id": "e38c9cf0c412a729c225fa2b844f4ee4|h2h|Lecce",
+      "pick": "Lecce",
+      "fair": 11.004,
+      "books": {
+       "Winamax": 9.0,
+       "Betclic": 9.5
+      }
+     }
+    ]
+   }
+  },
+  {
    "event": "fc024ad509a94c943ee4a8f95afbd47a",
    "sport_key": "soccer_spain_la_liga",
    "sport": "La Liga - Spain",
@@ -1392,19 +1122,19 @@
      {
       "id": "fc024ad509a94c943ee4a8f95afbd47a|h2h|Draw",
       "pick": "Nul",
-      "fair": 13.887,
+      "fair": 13.889,
       "books": {
        "Winamax": 11.0,
-       "Betclic": 9.25
+       "Betclic": 9.0
       }
      },
      {
       "id": "fc024ad509a94c943ee4a8f95afbd47a|h2h|Getafe",
       "pick": "Getafe",
-      "fair": 27.167,
+      "fair": 27.088,
       "books": {
        "Winamax": 22.0,
-       "Betclic": 22.0
+       "Betclic": 21.0
       }
      }
     ]
@@ -1539,16 +1269,16 @@
      {
       "id": "a4b6f876d00cf267fe28f4bca33b3f4e|h2h|Parma",
       "pick": "Parma",
-      "fair": 7.721,
+      "fair": 7.733,
       "books": {
-       "Winamax": 6.75,
-       "Betclic": 6.75
+       "Winamax": 6.5,
+       "Betclic": 6.5
       }
      },
      {
       "id": "a4b6f876d00cf267fe28f4bca33b3f4e|h2h|Draw",
       "pick": "Nul",
-      "fair": 5.109,
+      "fair": 5.124,
       "books": {
        "Winamax": 4.8,
        "Betclic": 4.6
@@ -1557,10 +1287,10 @@
      {
       "id": "a4b6f876d00cf267fe28f4bca33b3f4e|h2h|Napoli",
       "pick": "Napoli",
-      "fair": 1.482,
+      "fair": 1.48,
       "books": {
-       "Winamax": 1.39,
-       "Betclic": 1.36
+       "Winamax": 1.4,
+       "Betclic": 1.37
       }
      }
     ]
@@ -1578,7 +1308,7 @@
      {
       "id": "b5903f892ee330960d3215c42390d6af|h2h|Real Racing Club de Santander",
       "pick": "Real Racing Club de Santander",
-      "fair": 4.385,
+      "fair": 4.371,
       "books": {
        "Winamax": 3.85,
        "Betclic": 4.15
@@ -1587,7 +1317,7 @@
      {
       "id": "b5903f892ee330960d3215c42390d6af|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.695,
+      "fair": 4.722,
       "books": {
        "Winamax": 4.2,
        "Betclic": 4.05
@@ -1596,10 +1326,10 @@
      {
       "id": "b5903f892ee330960d3215c42390d6af|h2h|Athletic Bilbao",
       "pick": "Athletic Bilbao",
-      "fair": 1.789,
+      "fair": 1.788,
       "books": {
-       "Winamax": 1.66,
-       "Betclic": 1.64
+       "Winamax": 1.64,
+       "Betclic": 1.63
       }
      }
     ]
@@ -1617,10 +1347,10 @@
      {
       "id": "b8be5d6fc3274b3e4ab7f0d8b405a186|h2h|Málaga",
       "pick": "Málaga",
-      "fair": 2.689,
+      "fair": 2.607,
       "books": {
        "Winamax": 2.4,
-       "Betclic": 2.4
+       "Betclic": 2.37
       }
      },
      {
@@ -1635,49 +1365,10 @@
      {
       "id": "b8be5d6fc3274b3e4ab7f0d8b405a186|h2h|Elche CF",
       "pick": "Elche CF",
-      "fair": 2.761,
+      "fair": 2.854,
       "books": {
-       "Winamax": 2.5,
-       "Betclic": 2.58
-      }
-     }
-    ]
-   }
-  },
-  {
-   "event": "b55726d50de69aed81b7f557d280e5fe",
-   "sport_key": "soccer_italy_serie_a",
-   "sport": "Serie A - Italy",
-   "home": "Bologna",
-   "away": "Juventus",
-   "start": "2027-01-03T19:45:00Z",
-   "markets": {
-    "h2h": [
-     {
-      "id": "b55726d50de69aed81b7f557d280e5fe|h2h|Bologna",
-      "pick": "Bologna",
-      "fair": 4.362,
-      "books": {
-       "Winamax": 3.85,
-       "Betclic": 3.8
-      }
-     },
-     {
-      "id": "b55726d50de69aed81b7f557d280e5fe|h2h|Draw",
-      "pick": "Nul",
-      "fair": 3.558,
-      "books": {
-       "Winamax": 3.45,
-       "Betclic": 3.27
-      }
-     },
-     {
-      "id": "b55726d50de69aed81b7f557d280e5fe|h2h|Juventus",
-      "pick": "Juventus",
-      "fair": 2.042,
-      "books": {
-       "Winamax": 1.9,
-       "Betclic": 1.88
+       "Winamax": 2.55,
+       "Betclic": 2.62
       }
      }
     ]
@@ -1723,6 +1414,45 @@
    }
   },
   {
+   "event": "b55726d50de69aed81b7f557d280e5fe",
+   "sport_key": "soccer_italy_serie_a",
+   "sport": "Serie A - Italy",
+   "home": "Bologna",
+   "away": "Juventus",
+   "start": "2027-01-03T19:45:00Z",
+   "markets": {
+    "h2h": [
+     {
+      "id": "b55726d50de69aed81b7f557d280e5fe|h2h|Bologna",
+      "pick": "Bologna",
+      "fair": 4.212,
+      "books": {
+       "Winamax": 3.85,
+       "Betclic": 3.78
+      }
+     },
+     {
+      "id": "b55726d50de69aed81b7f557d280e5fe|h2h|Draw",
+      "pick": "Nul",
+      "fair": 3.562,
+      "books": {
+       "Winamax": 3.5,
+       "Betclic": 3.27
+      }
+     },
+     {
+      "id": "b55726d50de69aed81b7f557d280e5fe|h2h|Juventus",
+      "pick": "Juventus",
+      "fair": 2.075,
+      "books": {
+       "Winamax": 1.9,
+       "Betclic": 1.89
+      }
+     }
+    ]
+   }
+  },
+  {
    "event": "6c6e37e9f543534624f7d133c221021f",
    "sport_key": "soccer_spain_la_liga",
    "sport": "La Liga - Spain",
@@ -1734,25 +1464,25 @@
      {
       "id": "6c6e37e9f543534624f7d133c221021f|h2h|Celta Vigo",
       "pick": "Celta Vigo",
-      "fair": 2.015,
+      "fair": 2.024,
       "books": {
-       "Winamax": 1.88,
-       "Betclic": 1.82
+       "Winamax": 1.9,
+       "Betclic": 1.83
       }
      },
      {
       "id": "6c6e37e9f543534624f7d133c221021f|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.72,
+      "fair": 3.686,
       "books": {
        "Winamax": 3.5,
-       "Betclic": 3.37
+       "Betclic": 3.35
       }
      },
      {
       "id": "6c6e37e9f543534624f7d133c221021f|h2h|Deportivo La Coruña",
       "pick": "Deportivo La Coruña",
-      "fair": 4.257,
+      "fair": 4.264,
       "books": {
        "Winamax": 3.85,
        "Betclic": 3.93
@@ -1793,7 +1523,7 @@
       "pick": "Alavés",
       "fair": 4.841,
       "books": {
-       "Winamax": 4.4,
+       "Winamax": 4.3,
        "Betclic": 4.45
       }
      }
@@ -2046,7 +1776,7 @@
      {
       "id": "2b207bc77eba283e25b2bb032cefe72c|h2h|AC Milan",
       "pick": "AC Milan",
-      "fair": 1.87,
+      "fair": 1.84,
       "books": {
        "Winamax": 1.7,
        "Betclic": 1.68
@@ -2055,19 +1785,19 @@
      {
       "id": "2b207bc77eba283e25b2bb032cefe72c|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.181,
+      "fair": 4.228,
       "books": {
-       "Winamax": 3.8,
+       "Winamax": 3.85,
        "Betclic": 3.73
       }
      },
      {
       "id": "2b207bc77eba283e25b2bb032cefe72c|h2h|Fiorentina",
       "pick": "Fiorentina",
-      "fair": 4.423,
+      "fair": 4.543,
       "books": {
        "Winamax": 4.0,
-       "Betclic": 4.25
+       "Betclic": 4.2
       }
      }
     ]
@@ -2127,7 +1857,7 @@
       "fair": 1.568,
       "books": {
        "Winamax": 1.47,
-       "Betclic": 1.45
+       "Betclic": 1.44
       }
      },
      {
@@ -2145,7 +1875,7 @@
       "fair": 6.913,
       "books": {
        "Winamax": 5.9,
-       "Betclic": 6.0
+       "Betclic": 6.1
       }
      }
     ]
@@ -2397,7 +2127,7 @@
      {
       "id": "7310b32b178552e3140f1a223f4cc683|h2h|Lazio",
       "pick": "Lazio",
-      "fair": 2.87,
+      "fair": 2.84,
       "books": {
        "Winamax": 2.45,
        "Betclic": 2.57
@@ -2406,7 +2136,7 @@
      {
       "id": "7310b32b178552e3140f1a223f4cc683|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.991,
+      "fair": 3.993,
       "books": {
        "Winamax": 3.75,
        "Betclic": 3.65
@@ -2415,7 +2145,7 @@
      {
       "id": "7310b32b178552e3140f1a223f4cc683|h2h|Inter Milan",
       "pick": "Inter Milan",
-      "fair": 2.493,
+      "fair": 2.516,
       "books": {
        "Winamax": 2.25,
        "Betclic": 2.28
@@ -2604,7 +2334,7 @@
       "fair": 4.716,
       "books": {
        "Winamax": 4.3,
-       "Betclic": 3.98
+       "Betclic": 4.15
       }
      },
      {
@@ -2613,7 +2343,7 @@
       "fair": 4.664,
       "books": {
        "Winamax": 4.2,
-       "Betclic": 4.25
+       "Betclic": 4.45
       }
      }
     ]
@@ -2634,7 +2364,7 @@
       "fair": 2.503,
       "books": {
        "Winamax": 2.25,
-       "Betclic": 2.18
+       "Betclic": 2.2
       }
      },
      {
@@ -2643,7 +2373,7 @@
       "fair": 3.289,
       "books": {
        "Winamax": 3.15,
-       "Betclic": 3.0
+       "Betclic": 3.08
       }
      },
      {
@@ -2652,7 +2382,7 @@
       "fair": 3.373,
       "books": {
        "Winamax": 3.05,
-       "Betclic": 3.03
+       "Betclic": 3.1
       }
      }
     ]
@@ -2682,7 +2412,7 @@
       "fair": 7.969,
       "books": {
        "Winamax": 7.0,
-       "Betclic": 6.4
+       "Betclic": 6.25
       }
      },
      {
@@ -2925,7 +2655,7 @@
       "fair": 3.099,
       "books": {
        "Winamax": 2.85,
-       "Betclic": 2.83
+       "Betclic": 2.85
       }
      }
     ]
@@ -2994,7 +2724,7 @@
       "fair": 16.926,
       "books": {
        "Winamax": 14.0,
-       "Betclic": 9.25
+       "Betclic": 9.0
       }
      },
      {
@@ -3219,7 +2949,7 @@
       "fair": 2.025,
       "books": {
        "Winamax": 1.88,
-       "Betclic": 1.85
+       "Betclic": 1.86
       }
      },
      {
@@ -3236,8 +2966,8 @@
       "pick": "Villarreal",
       "fair": 3.767,
       "books": {
-       "Winamax": 3.2,
-       "Betclic": 3.3
+       "Winamax": 3.15,
+       "Betclic": 3.27
       }
      }
     ]
@@ -3257,8 +2987,8 @@
       "pick": "CA Osasuna",
       "fair": 10.603,
       "books": {
-       "Winamax": 7.75,
-       "Betclic": 8.25
+       "Winamax": 8.0,
+       "Betclic": 8.5
       }
      },
      {
@@ -3266,8 +2996,8 @@
       "pick": "Nul",
       "fair": 6.892,
       "books": {
-       "Winamax": 6.5,
-       "Betclic": 5.9
+       "Winamax": 6.75,
+       "Betclic": 6.0
       }
      },
      {
@@ -3275,8 +3005,8 @@
       "pick": "Barcelona",
       "fair": 1.315,
       "books": {
-       "Winamax": 1.24,
-       "Betclic": 1.21
+       "Winamax": 1.22,
+       "Betclic": 1.19
       }
      }
     ]
@@ -3294,16 +3024,16 @@
      {
       "id": "4a078ace19918987eefe21d178202931|h2h|Sevilla",
       "pick": "Sevilla",
-      "fair": 1.964,
+      "fair": 1.966,
       "books": {
-       "Winamax": 1.88,
-       "Betclic": 1.82
+       "Winamax": 1.86,
+       "Betclic": 1.81
       }
      },
      {
       "id": "4a078ace19918987eefe21d178202931|h2h|Draw",
       "pick": "Nul",
-      "fair": 3.739,
+      "fair": 3.753,
       "books": {
        "Winamax": 3.45,
        "Betclic": 3.28
@@ -3312,10 +3042,10 @@
      {
       "id": "4a078ace19918987eefe21d178202931|h2h|Celta Vigo",
       "pick": "Celta Vigo",
-      "fair": 4.475,
+      "fair": 4.447,
       "books": {
        "Winamax": 3.8,
-       "Betclic": 3.78
+       "Betclic": 3.83
       }
      }
     ]
@@ -3413,8 +3143,8 @@
       "pick": "Augsburg",
       "fair": 1.801,
       "books": {
-       "Winamax": 1.64,
-       "Betclic": 1.64
+       "Winamax": 1.68,
+       "Betclic": 1.67
       }
      },
      {
@@ -3423,7 +3153,7 @@
       "fair": 4.623,
       "books": {
        "Winamax": 4.2,
-       "Betclic": 4.05
+       "Betclic": 4.0
       }
      },
      {
@@ -3431,8 +3161,8 @@
       "pick": "Borussia Monchengladbach",
       "fair": 4.38,
       "books": {
-       "Winamax": 3.6,
-       "Betclic": 3.8
+       "Winamax": 3.5,
+       "Betclic": 3.68
       }
      }
     ]
@@ -4035,28 +3765,28 @@
      {
       "id": "0e77f336282d3e01fc055f4874d5fbdb|h2h|Bodø/Glimt",
       "pick": "Bodø/Glimt",
-      "fair": 4.136,
+      "fair": 4.179,
       "books": {
-       "Winamax": 3.5,
-       "Betclic": 3.55
+       "Winamax": 3.6,
+       "Betclic": 3.65
       }
      },
      {
       "id": "0e77f336282d3e01fc055f4874d5fbdb|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.399,
+      "fair": 4.431,
       "books": {
        "Winamax": 3.9,
-       "Betclic": 3.6
+       "Betclic": 3.65
       }
      },
      {
       "id": "0e77f336282d3e01fc055f4874d5fbdb|h2h|Atlético Madrid",
       "pick": "Atlético Madrid",
-      "fair": 1.884,
+      "fair": 1.869,
       "books": {
-       "Winamax": 1.78,
-       "Betclic": 1.72
+       "Winamax": 1.74,
+       "Betclic": 1.69
       }
      }
     ]
@@ -4074,28 +3804,28 @@
      {
       "id": "8b3488fd76b7cfd5728f37d0da7f5474|h2h|Galatasaray",
       "pick": "Galatasaray",
-      "fair": 1.796,
+      "fair": 1.848,
       "books": {
-       "Winamax": 1.58,
-       "Betclic": 1.55
+       "Winamax": 1.64,
+       "Betclic": 1.63
       }
      },
      {
       "id": "8b3488fd76b7cfd5728f37d0da7f5474|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.37,
+      "fair": 4.285,
       "books": {
-       "Winamax": 4.4,
-       "Betclic": 4.0
+       "Winamax": 4.2,
+       "Betclic": 3.83
       }
      },
      {
       "id": "8b3488fd76b7cfd5728f37d0da7f5474|h2h|Feyenoord",
       "pick": "Feyenoord",
-      "fair": 4.664,
+      "fair": 4.432,
       "books": {
-       "Winamax": 4.0,
-       "Betclic": 4.1
+       "Winamax": 3.7,
+       "Betclic": 3.8
       }
      }
     ]
@@ -4659,28 +4389,28 @@
      {
       "id": "d9e344457caf6a19a49de3e41628d2b2|h2h|Viking FK",
       "pick": "Viking FK",
-      "fair": 3.31,
+      "fair": 3.338,
       "books": {
-       "Winamax": 2.6,
-       "Betclic": 2.73
+       "Winamax": 2.7,
+       "Betclic": 2.8
       }
      },
      {
       "id": "d9e344457caf6a19a49de3e41628d2b2|h2h|Draw",
       "pick": "Nul",
-      "fair": 4.484,
+      "fair": 4.513,
       "books": {
        "Winamax": 4.1,
-       "Betclic": 3.83
+       "Betclic": 3.85
       }
      },
      {
       "id": "d9e344457caf6a19a49de3e41628d2b2|h2h|PSV Eindhoven",
       "pick": "PSV Eindhoven",
-      "fair": 2.106,
+      "fair": 2.089,
       "books": {
-       "Winamax": 1.96,
-       "Betclic": 1.95
+       "Winamax": 1.92,
+       "Betclic": 1.91
       }
      }
     ]
